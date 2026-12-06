@@ -1,0 +1,13 @@
+panel	events	genes	contrast	distance_sq	permutation_p
+eligible	1254	786	EzhDKO minus WT	2.773510019225796	0.1
+eligible	1254	786	addback minus EzhDKO	8.718149401829578	0.1
+eligible	1254	786	addback minus WT	5.88983095565527	0.1
+omit both hit genes	1251	784	EzhDKO minus WT	1.8492200790806237	0.1
+omit both hit genes	1251	784	addback minus EzhDKO	7.877377117940341	0.1
+omit both hit genes	1251	784	addback minus WT	5.8979790901667	0.1
+omit Ezh1 and Ezh2	1251	785	EzhDKO minus WT	2.706267234432744	0.1
+omit Ezh1 and Ezh2	1251	785	addback minus EzhDKO	7.69361539435522	0.1
+omit Ezh1 and Ezh2	1251	785	addback minus WT	5.38279531585431	0.1
+depth at least 50	399	263	EzhDKO minus WT	3.4647011260385625	0.1
+depth at least 50	399	263	addback minus EzhDKO	7.946578681474421	0.1
+depth at least 50	399	263	addback minus WT	4.7376550465651235	0.1

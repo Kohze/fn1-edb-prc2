@@ -1,0 +1,6 @@
+﻿resource	accession_or_version	source
+Assignment and exon counts	Three-arm stem-cell EZH2 loss and rescue	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103685
+Independent PRC2 series	Core and accessory subunit knockout cell lines	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127804
+Independent binding and knockdown	mouse stem-cell RBFOX2 iCLIP and two hairpins	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54794
+Enriched mm9 clusters	FHFOX2 enriched over untagged control	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM1324nnn/GSM1324105/suppl/GSM1324105_FHFOX2_clusters_enrichedOverUntagFOX2.bed.gz
+UCSC coordinate chain	mm10 to mm9	https://hgdownload.soe.ucsc.edu/goldenPath/mm10/liftOver/mm10ToMm9.over.chain.gz

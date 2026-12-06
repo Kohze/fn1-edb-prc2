@@ -1,0 +1,380 @@
+item	title	description	file
+S1	RNA counts by genotype	RNA counts by genotype	source_data/prc2_esc_junction_groups.tsv.gz
+S2	Screen and thresholds	Screen and thresholds	source_data/prc2_esc_addback_screen.tsv
+S2	Screen and thresholds	Exact permutation result	source_data/prc2_esc_addback_global_null.tsv
+S3	Interaction calculations	Interaction calculations	source_data/prc2_fn1_factorial_interactions.tsv
+S4	Library-level matched RNA	Library-level matched RNA	source_data/fn1_CJ7_clone99_RNA.tsv
+S4	Library-level matched RNA	Stage contrasts	source_data/fn1_CJ7_clone99_contrasts.tsv
+S4	Library-level matched RNA	Regulator-adjusted models	source_data/fn1_CJ7_regulator_adjustment.tsv
+S5	Local histone-mark windows and accession records	All windows, coverage fractions and track accessions	source_data/ezh_local_mark_return_measurements.tsv
+S6	Window and flank sensitivity	Window and flank sensitivity	source_data/ezh_local_mark_return_contrasts.tsv
+S6	Window and flank sensitivity	Fn1 RNA	source_data/fn1_edab_enzyme_junctions.tsv
+S6	Window and flank sensitivity	Full-transcript estimates	source_data/prc2_rescue_transcript_samples.tsv
+S7	Calibration record	Calibration record	source_data/ezh_spikein_calibrated_fly_aligned.tsv
+S8	Deposited gene counts and size factors	Deposited gene counts and size factors	source_data/prc2_candidate_gene_counts.tsv
+S8	Deposited gene counts and size factors	Normalized junction counts	source_data/prc2_fn1_normalized_junction_counts.tsv
+S9	Per-embryo counts at both stringencies	Per-embryo counts at both stringencies	source_data/fn1_edab_e85_prefix_junctions.tsv
+S10	Patterns and counts per specimen	Patterns and counts per specimen	source_data/fn1_edb_fragment_patterns.tsv.gz
+S10	Patterns and counts per specimen	Four-state counts	source_data/fn1_edb_fragment_pairs.tsv
+S10	Patterns and counts per specimen	All tests	source_data/fn1_edb_fragment_tests_all.tsv
+S10	Patterns and counts per specimen	Quality sensitivity	source_data/fn1_edb_fragment_tests_qc_pass.tsv
+S11	Fn1 junction counts after inhibitor withdrawal and read-level quality checks	Per-library junction counts	source_data/fn1_ezh_release_junction_samples.tsv
+S11	Fn1 junction counts after inhibitor withdrawal and read-level quality checks	Group and overhang sensitivity	source_data/fn1_ezh_release_junction_groups.tsv
+S11	Fn1 junction counts after inhibitor withdrawal and read-level quality checks	Mate and depth audit	source_data/fn1_ezh_release_junction_qc.tsv
+S12	Fn1 measurements and experimental provenance	Source measurements	source_data/Fn1_Polycomb_findings.md
+S13	Figure source data	library counts	library_counts.tsv
+S13	Figure source data	paired exon loss	paired_exon_loss.tsv
+S13	Figure source data	spike calibrated chromatin	spike_calibrated_chromatin.tsv
+S13	Figure source data	figure 4 source	figure_4_source.tsv
+S13	Figure source data	figure 5 source	figure_5_source.tsv
+S14	Recovery of EDB relative to EDA in the same library	gene coordinates.tsv	source_data/gene_coordinates.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette accessory interaction	source_data/fn1_all_cassette_accessory_interaction.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette accessory interaction figure	source_data/fn1_all_cassette_accessory_interaction_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette accessory interaction figure	source_data/fn1_all_cassette_accessory_interaction_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette accessory interaction figure	source_data/fn1_all_cassette_accessory_interaction_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette accessory interactions	source_data/fn1_all_cassette_accessory_interactions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette core accessory	source_data/fn1_all_cassette_core_accessory.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette core accessory	source_data/fn1_all_cassette_core_accessory.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette counts.tsv	source_data/fn1_all_cassette_counts.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distance allocations	source_data/fn1_all_cassette_distance_allocations.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distance figure	source_data/fn1_all_cassette_distance_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distance figure	source_data/fn1_all_cassette_distance_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distance figure	source_data/fn1_all_cassette_distance_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distance holdout	source_data/fn1_all_cassette_distance_holdout.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distance holdouts	source_data/fn1_all_cassette_distance_holdouts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distance ranks	source_data/fn1_all_cassette_distance_ranks.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct figure	source_data/fn1_all_cassette_distinct_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct figure	source_data/fn1_all_cassette_distinct_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct figure	source_data/fn1_all_cassette_distinct_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct knockouts	source_data/fn1_all_cassette_distinct_knockouts.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct knockouts	source_data/fn1_all_cassette_distinct_knockouts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct permutation	source_data/fn1_all_cassette_distinct_permutation.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct permutations	source_data/fn1_all_cassette_distinct_permutations.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette distinct ranks	source_data/fn1_all_cassette_distinct_ranks.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette exact rescue	source_data/fn1_all_cassette_exact_rescue.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette exact rescue boundaries	source_data/fn1_all_cassette_exact_rescue_boundaries.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette exact rescue events	source_data/fn1_all_cassette_exact_rescue_events.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette exact rescue summary	source_data/fn1_all_cassette_exact_rescue_summary.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette external knockout	source_data/fn1_all_cassette_external_knockout.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette external knockout figure	source_data/fn1_all_cassette_external_knockout_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette external knockout figure	source_data/fn1_all_cassette_external_knockout_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette external knockout figure	source_data/fn1_all_cassette_external_knockout_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette external knockout scores	source_data/fn1_all_cassette_external_knockout_scores.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette external panel.tsv	source_data/fn1_all_cassette_external_panel.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette external panel extract	source_data/fn1_all_cassette_external_panel_extract.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal recovery	source_data/fn1_all_cassette_focal_recovery.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal recovery fractions	source_data/fn1_all_cassette_focal_recovery_fractions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal reference	source_data/fn1_all_cassette_focal_reference.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal reference figure	source_data/fn1_all_cassette_focal_reference_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal reference figure	source_data/fn1_all_cassette_focal_reference_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal reference figure	source_data/fn1_all_cassette_focal_reference_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal reference joint	source_data/fn1_all_cassette_focal_reference_joint.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette focal reference pairs	source_data/fn1_all_cassette_focal_reference_pairs.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid	source_data/fn1_all_cassette_grid.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid assignments	source_data/fn1_all_cassette_grid_assignments.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid clip	source_data/fn1_all_cassette_grid_clip.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid clip focal	source_data/fn1_all_cassette_grid_clip_focal.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid clip mm9.bed	source_data/fn1_all_cassette_grid_clip_mm9.bed.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid clip profiles	source_data/fn1_all_cassette_grid_clip_profiles.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid clip profiles.tsv	source_data/fn1_all_cassette_grid_clip_profiles.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid clip sites	source_data/fn1_all_cassette_grid_clip_sites.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid external	source_data/fn1_all_cassette_grid_external.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid external	source_data/fn1_all_cassette_grid_external.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid figure	source_data/fn1_all_cassette_grid_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid hits	source_data/fn1_all_cassette_grid_hits.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid regulators	source_data/fn1_all_cassette_grid_regulators.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid regulators	source_data/fn1_all_cassette_grid_regulators.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid sources	source_data/fn1_all_cassette_grid_sources.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid specificity	source_data/fn1_all_cassette_grid_specificity.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette grid summary	source_data/fn1_all_cassette_grid_summary.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette holdout	source_data/fn1_all_cassette_holdout.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette holdout	source_data/fn1_all_cassette_holdout.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette holdout figure	source_data/fn1_all_cassette_holdout_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette holdout figure	source_data/fn1_all_cassette_holdout_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette holdout figure	source_data/fn1_all_cassette_holdout_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette holdout within	source_data/fn1_all_cassette_holdout_within.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette joint	source_data/fn1_all_cassette_joint.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette joint figure	source_data/fn1_all_cassette_joint_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette joint figure	source_data/fn1_all_cassette_joint_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette joint recovery	source_data/fn1_all_cassette_joint_recovery.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette nap1l4 interaction choices	source_data/fn1_all_cassette_nap1l4_interaction_choices.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette permutations	source_data/fn1_all_cassette_permutations.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile contrasts	source_data/fn1_all_cassette_profile_contrasts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile distances	source_data/fn1_all_cassette_profile_distances.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile distances	source_data/fn1_all_cassette_profile_distances.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile figure	source_data/fn1_all_cassette_profile_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile figure	source_data/fn1_all_cassette_profile_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile figure	source_data/fn1_all_cassette_profile_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile genes.tsv	source_data/fn1_all_cassette_profile_genes.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette profile omissions	source_data/fn1_all_cassette_profile_omissions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette ranked recovery	source_data/fn1_all_cassette_ranked_recovery.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette ranked recovery	source_data/fn1_all_cassette_ranked_recovery.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette ranked recovery figure	source_data/fn1_all_cassette_ranked_recovery_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette ranked recovery figure	source_data/fn1_all_cassette_ranked_recovery_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette ranked recovery figure	source_data/fn1_all_cassette_ranked_recovery_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette ranked recovery folds.tsv	source_data/fn1_all_cassette_ranked_recovery_folds.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette rbfox depletion counts.tsv	source_data/fn1_all_cassette_rbfox_depletion_counts.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette rbfox full counts.tsv	source_data/fn1_all_cassette_rbfox_full_counts.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette rbfox full rank	source_data/fn1_all_cassette_rbfox_full_rank.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette rbfox full rank	source_data/fn1_all_cassette_rbfox_full_rank.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette recount3	source_data/fn1_all_cassette_recount3.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette recount3 inputs	source_data/fn1_all_cassette_recount3_inputs.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette recovery precision	source_data/fn1_all_cassette_recovery_precision.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette recovery precision	source_data/fn1_all_cassette_recovery_precision.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette screen	source_data/fn1_all_cassette_screen.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature	source_data/fn1_all_cassette_signature.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature accessory.tsv	source_data/fn1_all_cassette_signature_accessory.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature association	source_data/fn1_all_cassette_signature_association.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature association	source_data/fn1_all_cassette_signature_association.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature canonical	source_data/fn1_all_cassette_signature_canonical.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature canonical	source_data/fn1_all_cassette_signature_canonical.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature effects	source_data/fn1_all_cassette_signature_effects.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature events	source_data/fn1_all_cassette_signature_events.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature figure	source_data/fn1_all_cassette_signature_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature omissions	source_data/fn1_all_cassette_signature_omissions.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature omissions	source_data/fn1_all_cassette_signature_omissions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature ranks	source_data/fn1_all_cassette_signature_ranks.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature ranks	source_data/fn1_all_cassette_signature_ranks.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette signature scores	source_data/fn1_all_cassette_signature_scores.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette summary	source_data/fn1_all_cassette_summary.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette thinning	source_data/fn1_all_cassette_thinning.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette thinning addback	source_data/fn1_all_cassette_thinning_addback.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette thinning depths	source_data/fn1_all_cassette_thinning_depths.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette thinning EzhDKO	source_data/fn1_all_cassette_thinning_EzhDKO.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette thinning pairs	source_data/fn1_all_cassette_thinning_pairs.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette thinning screen	source_data/fn1_all_cassette_thinning_screen.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette thinning WT	source_data/fn1_all_cassette_thinning_WT.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette transfer	source_data/fn1_all_cassette_transfer.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette transfer controls	source_data/fn1_all_cassette_transfer_controls.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette transfer controls	source_data/fn1_all_cassette_transfer_controls.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette transfer figure	source_data/fn1_all_cassette_transfer_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette transfer predictions	source_data/fn1_all_cassette_transfer_predictions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette transfer samples	source_data/fn1_all_cassette_transfer_samples.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 all cassette transfer stats	source_data/fn1_all_cassette_transfer_stats.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah	source_data/fn1_enah.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah age linkage decomposition	source_data/fn1_enah_age_linkage_decomposition.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah age linkage decomposition	source_data/fn1_enah_age_linkage_decomposition.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah bin return	source_data/fn1_enah_bin_return.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah bin return	source_data/fn1_enah_bin_return.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah bin return figure	source_data/fn1_enah_bin_return_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah bin return figure	source_data/fn1_enah_bin_return_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah bin return figure	source_data/fn1_enah_bin_return_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah bin return shifts	source_data/fn1_enah_bin_return_shifts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah calibrated windows	source_data/fn1_enah_calibrated_windows.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah chromatin	source_data/fn1_enah_chromatin.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah chromatin clip blocks	source_data/fn1_enah_chromatin_clip_blocks.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah chromatin clip blocks	source_data/fn1_enah_chromatin_clip_blocks.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah cls phase extract	source_data/fn1_enah_cls_phase_extract.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah cls phase reads.tsv	source_data/fn1_enah_cls_phase_reads.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah cofactor skip depth	source_data/fn1_enah_cofactor_skip_depth.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah cofactor skip output	source_data/fn1_enah_cofactor_skip_output.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah cofactor skip output	source_data/fn1_enah_cofactor_skip_output.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah context figure	source_data/fn1_enah_context_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah development	source_data/fn1_enah_development.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah development means	source_data/fn1_enah_development_means.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah double skip omissions	source_data/fn1_enah_double_skip_omissions.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah double skip omissions	source_data/fn1_enah_double_skip_omissions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah eda context	source_data/fn1_enah_eda_context.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah eda context events	source_data/fn1_enah_eda_context_events.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah eda context summary	source_data/fn1_enah_eda_context_summary.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah eda iiics	source_data/fn1_enah_eda_iiics.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah eda iiics contrasts	source_data/fn1_enah_eda_iiics_contrasts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah eda iiics mm10	source_data/fn1_enah_eda_iiics_mm10.txt
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah eda iiics reads.tsv	source_data/fn1_enah_eda_iiics_reads.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah esrp	source_data/fn1_enah_esrp.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah esrp	source_data/fn1_enah_esrp.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah external	source_data/fn1_enah_external.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah fn1 paired recovery	source_data/fn1_enah_fn1_paired_recovery.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah fn1 paired recovery figure	source_data/fn1_enah_fn1_paired_recovery_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah fn1 paired recovery figure	source_data/fn1_enah_fn1_paired_recovery_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah fn1 paired recovery figure	source_data/fn1_enah_fn1_paired_recovery_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah fn1 paired recovery library choices	source_data/fn1_enah_fn1_paired_recovery_library_choices.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah fn1 paired recovery scale intervals	source_data/fn1_enah_fn1_paired_recovery_scale_intervals.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene calibration	source_data/fn1_enah_gene_calibration.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene exons	source_data/fn1_enah_gene_exons.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene figure	source_data/fn1_enah_gene_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene figure	source_data/fn1_enah_gene_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene figure	source_data/fn1_enah_gene_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene flanks	source_data/fn1_enah_gene_flanks.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene flanks	source_data/fn1_enah_gene_flanks.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene ranks	source_data/fn1_enah_gene_ranks.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene ranks	source_data/fn1_enah_gene_ranks.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene tracks	source_data/fn1_enah_gene_tracks.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene tracks.tsv	source_data/fn1_enah_gene_tracks.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah gene windows	source_data/fn1_enah_gene_windows.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah GSE127804 JARID2 peaks.bed	source_data/fn1_enah_GSE127804_JARID2_peaks.bed.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah GSE127804 PCL2 peaks.bed	source_data/fn1_enah_GSE127804_PCL2_peaks.bed.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah GSE127804 SUZ12 peaks.bed	source_data/fn1_enah_GSE127804_SUZ12_peaks.bed.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah mesc rbfox2	source_data/fn1_enah_mesc_rbfox2.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah mesc rbfox2	source_data/fn1_enah_mesc_rbfox2.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah mesc rbfox2 counts	source_data/fn1_enah_mesc_rbfox2_counts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase balanced probe.tsv	source_data/fn1_enah_molecule_phase_balanced_probe.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase calls.tsv	source_data/fn1_enah_molecule_phase_calls.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase figure	source_data/fn1_enah_molecule_phase_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase figure	source_data/fn1_enah_molecule_phase_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase figure	source_data/fn1_enah_molecule_phase_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase linkage	source_data/fn1_enah_molecule_phase_linkage.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase mm10	source_data/fn1_enah_molecule_phase_mm10.txt
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase p10 balanced probe.tsv	source_data/fn1_enah_molecule_phase_p10_balanced_probe.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase p10 calls.tsv	source_data/fn1_enah_molecule_phase_p10_calls.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase p10 linkage	source_data/fn1_enah_molecule_phase_p10_linkage.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase p10 raw agreement	source_data/fn1_enah_molecule_phase_p10_raw_agreement.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase p10 raw calls.tsv	source_data/fn1_enah_molecule_phase_p10_raw_calls.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase p10 summary	source_data/fn1_enah_molecule_phase_p10_summary.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase p10 verified counts	source_data/fn1_enah_molecule_phase_p10_verified_counts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase raw agreement	source_data/fn1_enah_molecule_phase_raw_agreement.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase raw calls.tsv	source_data/fn1_enah_molecule_phase_raw_calls.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase summary	source_data/fn1_enah_molecule_phase_summary.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah molecule phase verified counts	source_data/fn1_enah_molecule_phase_verified_counts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 binding peaks	source_data/fn1_enah_nap1l4_binding_peaks.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 binding peaks	source_data/fn1_enah_nap1l4_binding_peaks.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 h3k27me3	source_data/fn1_enah_nap1l4_h3k27me3.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 h3k27me3 figure	source_data/fn1_enah_nap1l4_h3k27me3_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 h3k27me3 figure	source_data/fn1_enah_nap1l4_h3k27me3_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 h3k27me3 figure	source_data/fn1_enah_nap1l4_h3k27me3_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 h3k27me3 intervals.tsv	source_data/fn1_enah_nap1l4_h3k27me3_intervals.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 h3k27me3 manifest	source_data/fn1_enah_nap1l4_h3k27me3_manifest.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 h3k27me3 signal	source_data/fn1_enah_nap1l4_h3k27me3_signal.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage	source_data/fn1_enah_nap1l4_lineage.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage contrasts	source_data/fn1_enah_nap1l4_lineage_contrasts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage junctions	source_data/fn1_enah_nap1l4_lineage_junctions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage probe check	source_data/fn1_enah_nap1l4_lineage_probe_check.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage probe matches	source_data/fn1_enah_nap1l4_lineage_probe_matches.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage probes	source_data/fn1_enah_nap1l4_lineage_probes.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage runs	source_data/fn1_enah_nap1l4_lineage_runs.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage samples	source_data/fn1_enah_nap1l4_lineage_samples.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah nap1l4 lineage summary	source_data/fn1_enah_nap1l4_lineage_summary.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah normal development	source_data/fn1_enah_normal_development.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah orthology	source_data/fn1_enah_orthology.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah p10 phase reads.tsv	source_data/fn1_enah_p10_phase_reads.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah p10 raw reads.tsv	source_data/fn1_enah_p10_raw_reads.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah p4 phase extract	source_data/fn1_enah_p4_phase_extract.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah p4 phase reads.tsv	source_data/fn1_enah_p4_phase_reads.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah p4 raw extract	source_data/fn1_enah_p4_raw_extract.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah p4 raw reads.tsv	source_data/fn1_enah_p4_raw_reads.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase age decomposition	source_data/fn1_enah_phase_age_decomposition.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase age missing bounds	source_data/fn1_enah_phase_age_missing_bounds.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase age missing sex	source_data/fn1_enah_phase_age_missing_sex.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase age missing specimens	source_data/fn1_enah_phase_age_missing_specimens.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase age specimens	source_data/fn1_enah_phase_age_specimens.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase ages	source_data/fn1_enah_phase_ages.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase ages	source_data/fn1_enah_phase_ages.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase ages figure	source_data/fn1_enah_phase_ages_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase ages figure	source_data/fn1_enah_phase_ages_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase ages figure	source_data/fn1_enah_phase_ages_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase ages p10 check	source_data/fn1_enah_phase_ages_p10_check.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase cross tissue	source_data/fn1_enah_phase_cross_tissue.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase cross tissue	source_data/fn1_enah_phase_cross_tissue.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase cross tissue sampling	source_data/fn1_enah_phase_cross_tissue_sampling.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah phase cross tissue specimen tests	source_data/fn1_enah_phase_cross_tissue_specimen_tests.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah prc2 mark balance	source_data/fn1_enah_prc2_mark_balance.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah prc2 mark balance	source_data/fn1_enah_prc2_mark_balance.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah prc2 mark figure	source_data/fn1_enah_prc2_mark_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah prc2 mark figure	source_data/fn1_enah_prc2_mark_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah prc2 mark figure	source_data/fn1_enah_prc2_mark_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah prc2 mark windows	source_data/fn1_enah_prc2_mark_windows.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah rbfox2	source_data/fn1_enah_rbfox2.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah recovery metric	source_data/fn1_enah_recovery_metric.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah recovery metric	source_data/fn1_enah_recovery_metric.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah reference subsets	source_data/fn1_enah_reference_subsets.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah reference subsets	source_data/fn1_enah_reference_subsets.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah regulator counts	source_data/fn1_enah_regulator_counts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah regulators	source_data/fn1_enah_regulators.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip odds contrasts	source_data/fn1_enah_skip_odds_contrasts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip odds figure	source_data/fn1_enah_skip_odds_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip odds figure	source_data/fn1_enah_skip_odds_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip odds figure	source_data/fn1_enah_skip_odds_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip odds groups	source_data/fn1_enah_skip_odds_groups.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip odds libraries	source_data/fn1_enah_skip_odds_libraries.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip output	source_data/fn1_enah_skip_output.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah skip output	source_data/fn1_enah_skip_output.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial controls	source_data/fn1_enah_spatial_controls.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial controls	source_data/fn1_enah_spatial_controls.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial grid	source_data/fn1_enah_spatial_grid.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial grid phases.tsv	source_data/fn1_enah_spatial_grid_phases.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial omissions	source_data/fn1_enah_spatial_omissions.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial omissions	source_data/fn1_enah_spatial_omissions.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial recovery	source_data/fn1_enah_spatial_recovery.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial recovery	source_data/fn1_enah_spatial_recovery.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial recovery bins	source_data/fn1_enah_spatial_recovery_bins.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial rna	source_data/fn1_enah_spatial_rna.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial rna contexts	source_data/fn1_enah_spatial_rna_contexts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial rna figure	source_data/fn1_enah_spatial_rna_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial rna figure	source_data/fn1_enah_spatial_rna_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial rna figure	source_data/fn1_enah_spatial_rna_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial rna junctions.tsv	source_data/fn1_enah_spatial_rna_junctions.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial selections	source_data/fn1_enah_spatial_selections.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah spatial selections	source_data/fn1_enah_spatial_selections.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f contrasts	source_data/fn1_enah_y641f_contrasts.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f figure	source_data/fn1_enah_y641f_figure.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f figure	source_data/fn1_enah_y641f_figure.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f figure	source_data/fn1_enah_y641f_figure.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f rna	source_data/fn1_enah_y641f_rna.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f rna libraries	source_data/fn1_enah_y641f_rna_libraries.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f rna runs	source_data/fn1_enah_y641f_rna_runs.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f transfer	source_data/fn1_enah_y641f_transfer.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 enah y641f transfer	source_data/fn1_enah_y641f_transfer.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney donor query.tsv	source_data/fn1_kidney_donor_query.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics	source_data/fn1_kidney_eda_iiics.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics	source_data/fn1_kidney_eda_iiics.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics external	source_data/fn1_kidney_eda_iiics_external.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics external	source_data/fn1_kidney_eda_iiics_external.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics stage means	source_data/fn1_kidney_eda_iiics_stage_means.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics trajectory	source_data/fn1_kidney_eda_iiics_trajectory.pdf
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics trajectory	source_data/fn1_kidney_eda_iiics_trajectory.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics trajectory	source_data/fn1_kidney_eda_iiics_trajectory.svg
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney eda iiics two forms	source_data/fn1_kidney_eda_iiics_two_forms.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 kidney matrix audit	source_data/fn1_kidney_matrix_audit.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 muscle depth audit	source_data/fn1_muscle_depth_audit.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 pairing	source_data/fn1_pairing.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 screen	source_data/fn1_screen.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 screen figure	source_data/fn1_screen_figure.py
+S14	Recovery of EDB relative to EDA in the same library	lead figures	source_data/lead_figures.py
+S14	Recovery of EDB relative to EDA in the same library	literature comparison sensitivity	source_data/literature_comparison_sensitivity.py
+S14	Recovery of EDB relative to EDA in the same library	render article figure	source_data/render_article_figure.py
+S14	Recovery of EDB relative to EDA in the same library	revision figures	source_data/revision_figures.py
+S14	Recovery of EDB relative to EDA in the same library	fn1 edab SRP151926 counts.tsv	source_data/fn1_edab_SRP151926_counts.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 edab SRP187461 counts.tsv	source_data/fn1_edab_SRP187461_counts.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 long read joint libraries	source_data/fn1_long_read_joint_libraries.tsv
+S14	Recovery of EDB relative to EDA in the same library	fn1 long read models.tsv	source_data/fn1_long_read_models.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	fn1 long read sources	source_data/fn1_long_read_sources.tsv
+S14	Recovery of EDB relative to EDA in the same library	prc2 candidate gene counts	source_data/prc2_candidate_gene_counts.tsv
+S14	Recovery of EDB relative to EDA in the same library	prc2 SRP117246 manifest	source_data/prc2_SRP117246_manifest.tsv
+S14	Recovery of EDB relative to EDA in the same library	prc2 SRP187461 manifest	source_data/prc2_SRP187461_manifest.tsv
+S14	Recovery of EDB relative to EDA in the same library	mm10ToMm9.over.chain	source_data/mm10ToMm9.over.chain.gz
+S14	Recovery of EDB relative to EDA in the same library	figure 6 contrasts	figure_6_contrasts.tsv
+S14	Recovery of EDB relative to EDA in the same library	figure 6 source	figure_6_source.tsv
+S14	Recovery of EDB relative to EDA in the same library	lead enah fn1 specimens	source_data/lead_enah_fn1_specimens.tsv
+S14	Recovery of EDB relative to EDA in the same library	lead fn1 genotypes	source_data/lead_fn1_genotypes.tsv
+S14	Recovery of EDB relative to EDA in the same library	original figure 1	source_data/original_figure_1.pdf
+S14	Recovery of EDB relative to EDA in the same library	original figure 1	source_data/original_figure_1.svg
+S14	Recovery of EDB relative to EDA in the same library	original figure 1 caption	source_data/original_figure_1_caption.txt
+S14	Recovery of EDB relative to EDA in the same library	Offline manuscript, figure, link and numerical verification	verify.py
+S14	Recovery of EDB relative to EDA in the same library	Bibliography and source identifiers	reference_audit.tsv
+S14	Recovery of EDB relative to EDA in the same library	Exact junction counts from original stem-cell FASTQs	source_data/verify_raw_junctions.py
+S14	Recovery of EDB relative to EDA in the same library	Nine diagnostic 32-base sequences and genomic coordinates	source_data/fn1_raw_junction_probes.tsv
+S14	Recovery of EDB relative to EDA in the same library	Public FASTQ accessions, sizes, counts and MD5 checksums	source_data/fn1_raw_fastq_manifest.tsv
+S14	Recovery of EDB relative to EDA in the same library	Per-run counts of exact junction sequences	source_data/fn1_raw_junction_counts.tsv
+S14	Recovery of EDB relative to EDA in the same library	Group means and contrasts for the independent FASTQ check	source_data/fn1_raw_junction_effects.tsv
+S14	Recovery of EDB relative to EDA in the same library	Original annotated cassette panel	source_data/annotated_events.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	Original nominated-panel junction counts	source_data/prc2_esc_junction_samples.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	GENCODE M21 protein-coding exon records for Fn1 and Enah	source_data/fn1_enah_M21_exons.gtf.gz
+S14	Recovery of EDB relative to EDA in the same library	Coordinate-sorted BAM range reader for the kidney analysis	source_data/fn1_bam_ranges.py
+S14	Recovery of EDB relative to EDA in the same library	Eight ENCODE kidney input libraries	source_data/fn1_kidney_encode_inputs.tsv
+S14	Recovery of EDB relative to EDA in the same library	Sample identities for the craniofacial Rbfox2 comparison	source_data/plod2_rbfox2_craniofacial_sources.tsv
+S14	Recovery of EDB relative to EDA in the same library	External developmental sample assignments used for the two-exon comparison	source_data/magi1_g3bp2_external_anchor_samples.tsv.gz
+S14	Recovery of EDB relative to EDA in the same library	Source checks and interpretation of the results	AUDIT.md
+S14	Recovery of EDB relative to EDA in the same library	Specificity of all nine diagnostic sequences against the transcriptome and genome	source_data/verify_junction_probes.py
+S14	Recovery of EDB relative to EDA in the same library	All 20 supplementary figures	supplementary_figures.pdf
+S15	Independent RNA comparisons and selection sensitivity	Per-library inclusion and skipping counts in GSE305055 and GSE237656	source_data/external_junctions.tsv
+S15	Independent RNA comparisons and selection sensitivity	One-based inclusive SRA spot ranges used in the two independent RNA comparisons	source_data/external_ranges.tsv
+S15	Independent RNA comparisons and selection sensitivity	Exon means and within-library EDB versus EDA contrasts	source_data/external_contrasts.py
+S15	Independent RNA comparisons and selection sensitivity	Recount the canonical junctions for a single SRA run	source_data/external_recount.py
+S15	Independent RNA comparisons and selection sensitivity	Reproduce the two-study regulator comparison and the frozen Rbfox2 prediction	source_data/external_rbfox2_model.py
+S15	Independent RNA comparisons and selection sensitivity	Repeat exon selection with coverage determined in training libraries	source_data/external_training_coverage.py
+S15	Independent RNA comparisons and selection sensitivity	Calculate recovery sensitivity and exact two-sided loss contrasts	source_data/edb_recovery_sensitivity.py
+S15	Independent RNA comparisons and selection sensitivity	EDB recovery, omission ranges and exact EDB versus EDA loss tests	source_data/edb_recovery_summary.tsv
+S15	Independent RNA comparisons and selection sensitivity	EDB recovery after each omission of one library per arm	source_data/edb_recovery_omissions.tsv
+S15	Independent RNA comparisons and selection sensitivity	Library counts and normalized abundances for Srsf1, Rbfox2 and Srsf5 in both studies	source_data/regulator_library_counts.tsv
+S15	Independent RNA comparisons and selection sensitivity	Extract SUZ12 and H3K27me3 signal from the matched GSE305054 tracks	source_data/suz12_local_tracks.py
+S15	Independent RNA comparisons and selection sensitivity	Replicate chromatin signals, coverage, coordinates and track URLs	source_data/suz12_local_tracks.tsv

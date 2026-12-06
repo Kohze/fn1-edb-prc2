@@ -1,0 +1,771 @@
+prefix	series	run	sample	condition	gene	side	inclusion	canonical_skip	other	all_anchor_depth	pct
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Reps1	left	11	5	2	18	61.111111
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Reps1	right	101	5	0	106	95.283019
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Mta1	left	4	0	3	7	57.142857
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Mta1	right	2	0	3	5	40
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Arhgef40	left	0	1	0	1	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Arhgef40	right	0	1	0	1	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Mbnl2	left	21	23	1	45	46.666667
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Mbnl2	right	76	23	0	99	76.767677
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Sbf1	left	0	9	0	9	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Sbf1	right	0	9	0	9	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Sptan1	left	120	0	0	120	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Sptan1	right	103	0	0	103	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Ap1ar	left	3	8	0	11	27.272727
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Ap1ar	right	2	8	0	10	20
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Apba2	left	44	2	0	46	95.652174
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Apba2	right	47	2	0	49	95.918367
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Fbxo25	left	11	0	0	11	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Fbxo25	right	15	0	0	15	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Fn1_EDB	left	1	0	0	1	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Fn1_EDB	right	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Fn1_EDA	left	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289306	SAMN29804400	control	Fn1_EDA	right	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Reps1	left	7	4	4	15	46.666667
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Reps1	right	78	4	0	82	95.121951
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Mta1	left	10	0	0	10	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Mta1	right	6	0	2	8	75
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Arhgef40	left	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Arhgef40	right	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Mbnl2	left	28	14	0	42	66.666667
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Mbnl2	right	56	14	0	70	80
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Sbf1	left	0	9	0	9	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Sbf1	right	1	9	0	10	10
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Sptan1	left	141	0	0	141	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Sptan1	right	125	0	0	125	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Ap1ar	left	6	4	0	10	60
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Ap1ar	right	1	4	0	5	20
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Apba2	left	34	0	0	34	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Apba2	right	34	0	0	34	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Fbxo25	left	3	0	0	3	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Fbxo25	right	16	0	0	16	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Fn1_EDB	left	1	0	0	1	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Fn1_EDB	right	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Fn1_EDA	left	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289307	SAMN29804402	control	Fn1_EDA	right	2	0	0	2	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Reps1	left	8	3	3	14	57.142857
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Reps1	right	89	3	1	93	95.698925
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Mta1	left	7	0	3	10	70
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Mta1	right	5	0	9	14	35.714286
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Arhgef40	left	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Arhgef40	right	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Mbnl2	left	9	19	0	28	32.142857
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Mbnl2	right	61	19	0	80	76.25
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Sbf1	left	0	10	0	10	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Sbf1	right	0	10	0	10	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Sptan1	left	98	0	0	98	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Sptan1	right	103	0	0	103	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Ap1ar	left	5	4	0	9	55.555556
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Ap1ar	right	5	4	0	9	55.555556
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Apba2	left	39	0	0	39	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Apba2	right	37	0	0	37	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Fbxo25	left	6	0	0	6	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Fbxo25	right	11	0	0	11	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Fn1_EDB	left	1	0	0	1	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Fn1_EDB	right	1	0	0	1	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Fn1_EDA	left	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289308	SAMN29804403	KO	Fn1_EDA	right	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Reps1	left	11	10	3	24	45.833333
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Reps1	right	122	10	0	132	92.424242
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Mta1	left	10	0	2	12	83.333333
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Mta1	right	8	0	5	13	61.538462
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Arhgef40	left	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Arhgef40	right	0	0	0	0	
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Mbnl2	left	27	17	0	44	61.363636
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Mbnl2	right	72	17	0	89	80.898876
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Sbf1	left	0	5	0	5	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Sbf1	right	0	5	0	5	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Sptan1	left	131	0	0	131	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Sptan1	right	132	0	0	132	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Ap1ar	left	4	11	0	15	26.666667
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Ap1ar	right	3	11	0	14	21.428571
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Apba2	left	58	0	0	58	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Apba2	right	46	0	0	46	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Fbxo25	left	9	0	0	9	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Fbxo25	right	17	0	0	17	100
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Fn1_EDB	left	0	1	0	1	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Fn1_EDB	right	2	1	0	3	66.666667
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Fn1_EDA	left	0	1	0	1	0
+dnmt3a_cortex	Dnmt3a cKO P39 frontal cortical excitatory neurons	SRR20289309	SAMN29804404	KO	Fn1_EDA	right	0	1	0	1	0
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Reps1	left	10	37	1	48	20.833333
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Reps1	right	13	37	0	50	26
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Mta1	left	73	2	3	78	93.589744
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Mta1	right	52	2	0	54	96.296296
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Arhgef40	left	12	17	0	29	41.37931
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Arhgef40	right	9	17	0	26	34.615385
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Mbnl2	left	2	16	0	18	11.111111
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Mbnl2	right	5	16	0	21	23.809524
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Sbf1	left	39	0	0	39	100
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Sbf1	right	14	0	0	14	100
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Sptan1	left	69	181	0	250	27.6
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Sptan1	right	94	181	0	275	34.181818
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Ap1ar	left	7	1	0	8	87.5
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Ap1ar	right	2	1	0	3	66.666667
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Apba2	left	0	0	0	0	
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Apba2	right	0	0	0	0	
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Fbxo25	left	7	2	0	9	77.777778
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Fbxo25	right	3	2	0	5	60
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Fn1_EDB	left	162	43	0	205	79.02439
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Fn1_EDB	right	155	43	1	199	77.889447
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Fn1_EDA	left	218	52	0	270	80.740741
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786619	SAMN08616337	KO	Fn1_EDA	right	228	52	0	280	81.428571
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Reps1	left	8	30	5	43	18.604651
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Reps1	right	13	30	0	43	30.232558
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Mta1	left	64	5	8	77	83.116883
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Mta1	right	58	5	0	63	92.063492
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Arhgef40	left	7	12	0	19	36.842105
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Arhgef40	right	14	12	0	26	53.846154
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Mbnl2	left	3	15	0	18	16.666667
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Mbnl2	right	1	15	0	16	6.25
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Sbf1	left	48	0	0	48	100
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Sbf1	right	12	0	0	12	100
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Sptan1	left	104	197	0	301	34.551495
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Sptan1	right	113	197	0	310	36.451613
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Ap1ar	left	8	8	0	16	50
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Ap1ar	right	9	8	0	17	52.941176
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Apba2	left	0	0	0	0	
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Apba2	right	0	0	0	0	
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Fbxo25	left	13	3	0	16	81.25
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Fbxo25	right	9	3	0	12	75
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Fn1_EDB	left	231	77	0	308	75
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Fn1_EDB	right	185	77	1	263	70.342205
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Fn1_EDA	left	293	56	0	349	83.954155
+dnmt3a_embryo	Dnmt3a E14.5 Heart	SRR6786617	SAMN08616339	control	Fn1_EDA	right	295	56	0	351	84.045584
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Reps1	left	16	20	3	39	41.025641
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Reps1	right	31	20	0	51	60.784314
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Mta1	left	130	20	1	151	86.092715
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Mta1	right	105	20	1	126	83.333333
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Arhgef40	left	24	9	0	33	72.727273
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Arhgef40	right	15	9	0	24	62.5
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Mbnl2	left	2	4	0	6	33.333333
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Mbnl2	right	8	4	0	12	66.666667
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Sbf1	left	51	10	0	61	83.606557
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Sbf1	right	34	10	0	44	77.272727
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Sptan1	left	3	37	0	40	7.5
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Sptan1	right	6	37	0	43	13.953488
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Ap1ar	left	54	1	0	55	98.181818
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Ap1ar	right	55	1	0	56	98.214286
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Apba2	left	1	0	0	1	100
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Apba2	right	1	0	0	1	100
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Fbxo25	left	0	11	0	11	0
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Fbxo25	right	0	11	0	11	0
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Fn1_EDB	left	121	70	0	191	63.350785
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Fn1_EDB	right	95	70	0	165	57.575758
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Fn1_EDA	left	41	197	0	238	17.226891
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786618	SAMN08616338	control	Fn1_EDA	right	37	197	0	234	15.811966
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Reps1	left	20	18	2	40	50
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Reps1	right	28	18	0	46	60.869565
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Mta1	left	94	20	10	124	75.806452
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Mta1	right	80	20	0	100	80
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Arhgef40	left	8	3	0	11	72.727273
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Arhgef40	right	7	3	0	10	70
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Mbnl2	left	3	6	0	9	33.333333
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Mbnl2	right	5	6	0	11	45.454545
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Sbf1	left	43	12	0	55	78.181818
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Sbf1	right	36	12	0	48	75
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Sptan1	left	3	46	0	49	6.122449
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Sptan1	right	4	46	0	50	8
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Ap1ar	left	44	1	0	45	97.777778
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Ap1ar	right	43	1	0	44	97.727273
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Apba2	left	0	0	0	0	
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Apba2	right	0	0	0	0	
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Fbxo25	left	0	12	0	12	0
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Fbxo25	right	0	12	0	12	0
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Fn1_EDB	left	83	67	0	150	55.333333
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Fn1_EDB	right	62	67	0	129	48.062016
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Fn1_EDA	left	18	147	0	165	10.909091
+dnmt3a_embryo	Dnmt3a E14.5 Liver	SRR6786620	SAMN08616336	KO	Fn1_EDA	right	46	147	0	193	23.834197
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Reps1	left	15	20	1	36	41.666667
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Reps1	right	27	20	0	47	57.446809
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Mta1	left	72	0	2	74	97.297297
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Mta1	right	46	0	3	49	93.877551
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Arhgef40	left	55	14	1	70	78.571429
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Arhgef40	right	32	14	0	46	69.565217
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Mbnl2	left	17	20	0	37	45.945946
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Mbnl2	right	19	20	0	39	48.717949
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Sbf1	left	19	11	0	30	63.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Sbf1	right	20	11	0	31	64.516129
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Sptan1	left	310	60	0	370	83.783784
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Sptan1	right	276	60	0	336	82.142857
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Ap1ar	left	20	15	0	35	57.142857
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Ap1ar	right	12	15	0	27	44.444444
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Apba2	left	55	21	0	76	72.368421
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Apba2	right	51	21	0	72	70.833333
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Fbxo25	left	6	7	0	13	46.153846
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Fbxo25	right	9	7	0	16	56.25
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Fn1_EDB	left	960	367	0	1327	72.343632
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Fn1_EDB	right	796	367	3	1166	68.267581
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Fn1_EDA	left	1231	361	0	1592	77.324121
+granule_ezh	Ezh1 cKO DIV5	SRR25152353	SAMN36312520	KO	Fn1_EDA	right	768	361	3	1132	67.844523
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Reps1	left	17	8	2	27	62.962963
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Reps1	right	22	8	0	30	73.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Mta1	left	60	1	6	67	89.552239
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Mta1	right	20	1	1	22	90.909091
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Arhgef40	left	20	11	0	31	64.516129
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Arhgef40	right	13	11	1	25	52
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Mbnl2	left	11	6	1	18	61.111111
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Mbnl2	right	11	6	0	17	64.705882
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Sbf1	left	9	18	0	27	33.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Sbf1	right	13	18	0	31	41.935484
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Sptan1	left	280	16	0	296	94.594595
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Sptan1	right	255	16	0	271	94.095941
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Ap1ar	left	10	27	0	37	27.027027
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Ap1ar	right	9	27	0	36	25
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Apba2	left	80	6	0	86	93.023256
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Apba2	right	105	6	0	111	94.594595
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Fbxo25	left	20	4	0	24	83.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Fbxo25	right	21	4	0	25	84
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Fn1_EDB	left	144	77	0	221	65.158371
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Fn1_EDB	right	98	77	0	175	56
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Fn1_EDA	left	269	65	0	334	80.538922
+granule_ezh	Ezh1 cKO DIV5	SRR25152357	SAMN36312523	control	Fn1_EDA	right	197	65	1	263	74.904943
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Reps1	left	18	4	1	23	78.26087
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Reps1	right	19	4	0	23	82.608696
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Mta1	left	49	3	3	55	89.090909
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Mta1	right	25	3	2	30	83.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Arhgef40	left	13	11	1	25	52
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Arhgef40	right	12	11	1	24	50
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Mbnl2	left	20	13	0	33	60.606061
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Mbnl2	right	21	13	0	34	61.764706
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Sbf1	left	13	16	0	29	44.827586
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Sbf1	right	16	16	0	32	50
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Sptan1	left	270	14	0	284	95.070423
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Sptan1	right	248	14	0	262	94.656489
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Ap1ar	left	13	26	0	39	33.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Ap1ar	right	12	26	0	38	31.578947
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Apba2	left	67	5	0	72	93.055556
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Apba2	right	84	5	0	89	94.382022
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Fbxo25	left	27	3	0	30	90
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Fbxo25	right	26	3	0	29	89.655172
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Fn1_EDB	left	233	85	0	318	73.27044
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Fn1_EDB	right	174	85	0	259	67.181467
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Fn1_EDA	left	349	79	0	428	81.542056
+granule_ezh	Ezh1 cKO DIV5	SRR25152351	SAMN36312517	KO	Fn1_EDA	right	254	79	0	333	76.276276
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Reps1	left	10	12	0	22	45.454545
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Reps1	right	24	12	0	36	66.666667
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Mta1	left	46	2	2	50	92
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Mta1	right	34	2	1	37	91.891892
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Arhgef40	left	41	14	0	55	74.545455
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Arhgef40	right	27	14	0	41	65.853659
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Mbnl2	left	11	11	0	22	50
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Mbnl2	right	18	11	0	29	62.068966
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Sbf1	left	17	11	0	28	60.714286
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Sbf1	right	14	11	0	25	56
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Sptan1	left	272	28	0	300	90.666667
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Sptan1	right	252	28	0	280	90
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Ap1ar	left	13	15	0	28	46.428571
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Ap1ar	right	8	15	0	23	34.782609
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Apba2	left	38	23	0	61	62.295082
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Apba2	right	60	23	0	83	72.289157
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Fbxo25	left	7	10	0	17	41.176471
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Fbxo25	right	10	10	0	20	50
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Fn1_EDB	left	661	289	0	950	69.578947
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Fn1_EDB	right	574	289	3	866	66.281755
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Fn1_EDA	left	803	243	0	1046	76.768642
+granule_ezh	Ezh1 cKO DIV5	SRR25152352	SAMN36312519	KO	Fn1_EDA	right	496	243	0	739	67.117727
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Reps1	left	10	9	2	21	47.619048
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Reps1	right	18	9	0	27	66.666667
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Mta1	left	70	3	1	74	94.594595
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Mta1	right	52	3	1	56	92.857143
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Arhgef40	left	64	18	2	84	76.190476
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Arhgef40	right	73	18	1	92	79.347826
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Mbnl2	left	4	6	0	10	40
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Mbnl2	right	5	6	0	11	45.454545
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Sbf1	left	14	7	0	21	66.666667
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Sbf1	right	17	7	0	24	70.833333
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Sptan1	left	150	39	0	189	79.365079
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Sptan1	right	125	39	0	164	76.219512
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Ap1ar	left	6	10	0	16	37.5
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Ap1ar	right	12	10	0	22	54.545455
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Apba2	left	26	11	0	37	70.27027
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Apba2	right	48	11	0	59	81.355932
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Fbxo25	left	24	9	2	35	68.571429
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Fbxo25	right	18	9	0	27	66.666667
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Fn1_EDB	left	483	185	0	668	72.305389
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Fn1_EDB	right	360	185	0	545	66.055046
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Fn1_EDA	left	958	258	0	1216	78.782895
+granule_ezh	Ezh1 cKO DIV5	SRR25152359	SAMN36312525	control	Fn1_EDA	right	499	258	2	759	65.744401
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Reps1	left	16	2	0	18	88.888889
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Reps1	right	17	2	0	19	89.473684
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Mta1	left	48	0	3	51	94.117647
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Mta1	right	25	0	2	27	92.592593
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Arhgef40	left	25	9	1	35	71.428571
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Arhgef40	right	14	9	0	23	60.869565
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Mbnl2	left	16	10	0	26	61.538462
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Mbnl2	right	20	10	2	32	62.5
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Sbf1	left	4	15	0	19	21.052632
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Sbf1	right	14	15	0	29	48.275862
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Sptan1	left	324	24	0	348	93.103448
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Sptan1	right	302	24	0	326	92.638037
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Ap1ar	left	15	16	0	31	48.387097
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Ap1ar	right	11	16	0	27	40.740741
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Apba2	left	61	6	0	67	91.044776
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Apba2	right	87	6	0	93	93.548387
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Fbxo25	left	15	5	0	20	75
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Fbxo25	right	17	5	0	22	77.272727
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Fn1_EDB	left	301	127	0	428	70.327103
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Fn1_EDB	right	239	127	3	369	64.769648
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Fn1_EDA	left	484	77	0	561	86.27451
+granule_ezh	Ezh1 cKO DIV5	SRR25152355	SAMN36312518	KO	Fn1_EDA	right	314	77	0	391	80.306905
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Reps1	left	15	6	2	23	65.217391
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Reps1	right	24	6	0	30	80
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Mta1	left	38	4	3	45	84.444444
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Mta1	right	29	4	1	34	85.294118
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Arhgef40	left	16	4	0	20	80
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Arhgef40	right	21	4	2	27	77.777778
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Mbnl2	left	13	8	0	21	61.904762
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Mbnl2	right	13	8	0	21	61.904762
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Sbf1	left	9	16	0	25	36
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Sbf1	right	8	16	0	24	33.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Sptan1	left	249	26	0	275	90.545455
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Sptan1	right	223	26	0	249	89.558233
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Ap1ar	left	6	23	0	29	20.689655
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Ap1ar	right	13	23	0	36	36.111111
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Apba2	left	51	5	0	56	91.071429
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Apba2	right	76	5	0	81	93.82716
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Fbxo25	left	20	2	0	22	90.909091
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Fbxo25	right	21	2	0	23	91.304348
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Fn1_EDB	left	231	83	0	314	73.566879
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Fn1_EDB	right	154	83	0	237	64.978903
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Fn1_EDA	left	335	80	0	415	80.722892
+granule_ezh	Ezh1 cKO DIV5	SRR25152354	SAMN36312521	control	Fn1_EDA	right	252	80	0	332	75.903614
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Reps1	left	23	5	3	31	74.193548
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Reps1	right	24	5	0	29	82.758621
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Mta1	left	55	4	4	63	87.301587
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Mta1	right	22	4	3	29	75.862069
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Arhgef40	left	16	4	1	21	76.190476
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Arhgef40	right	15	4	2	21	71.428571
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Mbnl2	left	16	7	0	23	69.565217
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Mbnl2	right	21	7	0	28	75
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Sbf1	left	7	27	0	34	20.588235
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Sbf1	right	9	27	0	36	25
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Sptan1	left	290	17	0	307	94.462541
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Sptan1	right	259	17	0	276	93.84058
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Ap1ar	left	11	26	0	37	29.72973
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Ap1ar	right	11	26	0	37	29.72973
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Apba2	left	72	4	0	76	94.736842
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Apba2	right	102	4	1	107	95.327103
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Fbxo25	left	19	1	0	20	95
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Fbxo25	right	27	1	0	28	96.428571
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Fn1_EDB	left	227	86	0	313	72.523962
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Fn1_EDB	right	171	86	2	259	66.023166
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Fn1_EDA	left	312	61	0	373	83.646113
+granule_ezh	Ezh1 cKO DIV5	SRR25152356	SAMN36312522	control	Fn1_EDA	right	221	61	0	282	78.368794
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Reps1	left	12	19	2	33	36.363636
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Reps1	right	23	19	0	42	54.761905
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Mta1	left	49	1	0	50	98
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Mta1	right	37	1	6	44	84.090909
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Arhgef40	left	34	8	0	42	80.952381
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Arhgef40	right	31	8	0	39	79.487179
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Mbnl2	left	4	12	0	16	25
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Mbnl2	right	10	12	0	22	45.454545
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Sbf1	left	21	10	0	31	67.741935
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Sbf1	right	11	10	0	21	52.380952
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Sptan1	left	243	42	0	285	85.263158
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Sptan1	right	206	42	0	248	83.064516
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Ap1ar	left	5	10	0	15	33.333333
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Ap1ar	right	13	10	0	23	56.521739
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Apba2	left	32	14	0	46	69.565217
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Apba2	right	45	14	0	59	76.271186
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Fbxo25	left	14	5	1	20	70
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Fbxo25	right	12	5	0	17	70.588235
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Fn1_EDB	left	678	324	0	1002	67.664671
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Fn1_EDB	right	608	324	3	935	65.026738
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Fn1_EDA	left	918	279	0	1197	76.691729
+granule_ezh	Ezh1 cKO DIV5	SRR25152358	SAMN36312524	control	Fn1_EDA	right	540	279	2	821	65.773447
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Reps1	left	14	5	1	20	70
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Reps1	right	30	5	0	35	85.714286
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Mta1	left	72	0	8	80	90
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Mta1	right	24	0	6	30	80
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Arhgef40	left	44	5	0	49	89.795918
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Arhgef40	right	31	5	0	36	86.111111
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Mbnl2	left	21	12	0	33	63.636364
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Mbnl2	right	23	12	0	35	65.714286
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Sbf1	left	11	21	0	32	34.375
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Sbf1	right	18	21	0	39	46.153846
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Sptan1	left	346	63	0	409	84.596577
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Sptan1	right	355	63	0	418	84.92823
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Ap1ar	left	18	15	0	33	54.545455
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Ap1ar	right	17	15	0	32	53.125
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Apba2	left	66	3	0	69	95.652174
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Apba2	right	95	3	0	98	96.938776
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Fbxo25	left	28	6	0	34	82.352941
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Fbxo25	right	26	6	0	32	81.25
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Fn1_EDB	left	862	443	0	1305	66.05364
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Fn1_EDB	right	672	443	4	1119	60.053619
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Fn1_EDA	left	951	634	0	1585	60
+granule_ezh	UNC1999 DIV5	SRR23193237	SAMN32876151	KO	Fn1_EDA	right	769	634	3	1406	54.694168
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Reps1	left	12	15	3	30	40
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Reps1	right	32	15	0	47	68.085106
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Mta1	left	60	4	3	67	89.552239
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Mta1	right	34	4	6	44	77.272727
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Arhgef40	left	44	8	0	52	84.615385
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Arhgef40	right	30	8	0	38	78.947368
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Mbnl2	left	13	10	0	23	56.521739
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Mbnl2	right	21	10	0	31	67.741935
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Sbf1	left	15	17	0	32	46.875
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Sbf1	right	20	17	0	37	54.054054
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Sptan1	left	379	71	0	450	84.222222
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Sptan1	right	358	71	0	429	83.449883
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Ap1ar	left	18	27	0	45	40
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Ap1ar	right	16	27	0	43	37.209302
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Apba2	left	58	1	0	59	98.305085
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Apba2	right	78	1	0	79	98.734177
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Fbxo25	left	25	2	0	27	92.592593
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Fbxo25	right	21	2	0	23	91.304348
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Fn1_EDB	left	949	432	0	1381	68.71832
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Fn1_EDB	right	741	432	8	1181	62.743438
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Fn1_EDA	left	1215	664	0	1879	64.662054
+granule_ezh	UNC1999 DIV5	SRR23193238	SAMN32876152	control	Fn1_EDA	right	911	664	2	1577	57.767914
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Reps1	left	24	10	5	39	61.538462
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Reps1	right	42	10	0	52	80.769231
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Mta1	left	80	4	6	90	88.888889
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Mta1	right	30	4	7	41	73.170732
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Arhgef40	left	59	14	0	73	80.821918
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Arhgef40	right	42	14	0	56	75
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Mbnl2	left	36	26	0	62	58.064516
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Mbnl2	right	46	26	0	72	63.888889
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Sbf1	left	11	31	0	42	26.190476
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Sbf1	right	24	31	0	55	43.636364
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Sptan1	left	511	82	0	593	86.172007
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Sptan1	right	480	82	0	562	85.409253
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Ap1ar	left	16	26	0	42	38.095238
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Ap1ar	right	23	26	0	49	46.938776
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Apba2	left	92	1	0	93	98.924731
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Apba2	right	113	1	1	115	98.26087
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Fbxo25	left	38	5	0	43	88.372093
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Fbxo25	right	32	5	0	37	86.486486
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Fn1_EDB	left	1099	460	0	1559	70.493906
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Fn1_EDB	right	799	460	4	1263	63.262074
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Fn1_EDA	left	1299	729	0	2028	64.053254
+granule_ezh	UNC1999 DIV5	SRR23193236	SAMN32876150	KO	Fn1_EDA	right	963	729	1	1693	56.881276
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Reps1	left	6	5	2	13	46.153846
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Reps1	right	18	5	0	23	78.26087
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Mta1	left	58	2	3	63	92.063492
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Mta1	right	39	2	1	42	92.857143
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Arhgef40	left	35	5	0	40	87.5
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Arhgef40	right	30	5	0	35	85.714286
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Mbnl2	left	10	13	0	23	43.478261
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Mbnl2	right	18	13	0	31	58.064516
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Sbf1	left	13	12	0	25	52
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Sbf1	right	14	12	0	26	53.846154
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Sptan1	left	268	74	0	342	78.362573
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Sptan1	right	253	74	0	327	77.370031
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Ap1ar	left	12	9	0	21	57.142857
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Ap1ar	right	11	9	0	20	55
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Apba2	left	45	0	0	45	100
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Apba2	right	55	0	0	55	100
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Fbxo25	left	17	5	0	22	77.272727
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Fbxo25	right	21	5	0	26	80.769231
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Fn1_EDB	left	1027	413	0	1440	71.319444
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Fn1_EDB	right	724	413	8	1145	63.231441
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Fn1_EDA	left	1218	629	0	1847	65.944775
+granule_ezh	UNC1999 DIV5	SRR23193245	SAMN32876153	control	Fn1_EDA	right	915	629	0	1544	59.261658
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Reps1	left	30	91	5	126	23.809524
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Reps1	right	49	91	0	140	35
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Mta1	left	266	20	22	308	86.363636
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Mta1	right	283	20	0	303	93.39934
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Arhgef40	left	141	76	4	221	63.800905
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Arhgef40	right	121	76	0	197	61.42132
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Mbnl2	left	16	57	0	73	21.917808
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Mbnl2	right	17	57	0	74	22.972973
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Sbf1	left	119	2	0	121	98.347107
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Sbf1	right	121	2	0	123	98.373984
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Sptan1	left	119	358	0	477	24.947589
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Sptan1	right	103	358	0	461	22.342733
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Ap1ar	left	66	42	0	108	61.111111
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Ap1ar	right	66	42	0	108	61.111111
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Apba2	left	0	0	0	0	
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Apba2	right	0	0	0	0	
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Fbxo25	left	39	27	2	68	57.352941
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Fbxo25	right	38	27	0	65	58.461538
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Fn1_EDB	left	434	113	0	547	79.341865
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Fn1_EDB	right	410	113	6	529	77.504726
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Fn1_EDA	left	1029	161	0	1190	86.470588
+heart	Setd2 E12.5 heart	SRR13441173	SAMN17319584	KO	Fn1_EDA	right	817	161	1	979	83.452503
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Reps1	left	29	87	3	119	24.369748
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Reps1	right	30	87	0	117	25.641026
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Mta1	left	238	17	11	266	89.473684
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Mta1	right	241	17	2	260	92.692308
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Arhgef40	left	148	74	3	225	65.777778
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Arhgef40	right	124	74	1	199	62.311558
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Mbnl2	left	24	101	0	125	19.2
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Mbnl2	right	17	101	5	123	13.821138
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Sbf1	left	93	3	0	96	96.875
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Sbf1	right	105	3	0	108	97.222222
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Sptan1	left	122	265	0	387	31.524548
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Sptan1	right	125	265	0	390	32.051282
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Ap1ar	left	63	48	0	111	56.756757
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Ap1ar	right	103	48	0	151	68.211921
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Apba2	left	0	1	0	1	0
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Apba2	right	0	1	0	1	0
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Fbxo25	left	36	24	1	61	59.016393
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Fbxo25	right	41	24	0	65	63.076923
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Fn1_EDB	left	761	228	0	989	76.946411
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Fn1_EDB	right	549	228	3	780	70.384615
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Fn1_EDA	left	1200	200	0	1400	85.714286
+heart	Setd2 E12.5 heart	SRR13441174	SAMN17319583	control	Fn1_EDA	right	874	200	0	1074	81.378026
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Reps1	left	32	87	4	123	26.01626
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Reps1	right	40	87	1	128	31.25
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Mta1	left	175	11	12	198	88.383838
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Mta1	right	169	11	0	180	93.888889
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Arhgef40	left	123	54	1	178	69.101124
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Arhgef40	right	75	54	0	129	58.139535
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Mbnl2	left	28	78	0	106	26.415094
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Mbnl2	right	30	78	2	110	27.272727
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Sbf1	left	97	0	0	97	100
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Sbf1	right	82	0	0	82	100
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Sptan1	left	147	254	0	401	36.658354
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Sptan1	right	142	254	0	396	35.858586
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Ap1ar	left	59	48	0	107	55.140187
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Ap1ar	right	74	48	0	122	60.655738
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Apba2	left	0	0	0	0	
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Apba2	right	0	0	0	0	
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Fbxo25	left	32	24	0	56	57.142857
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Fbxo25	right	36	24	0	60	60
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Fn1_EDB	left	814	213	0	1027	79.259981
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Fn1_EDB	right	601	213	2	816	73.651961
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Fn1_EDA	left	1328	219	0	1547	85.843568
+heart	Setd2 E12.5 heart	SRR13441175	SAMN17319583	control	Fn1_EDA	right	1004	219	1	1224	82.026144
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Reps1	left	18	109	1	128	14.0625
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Reps1	right	20	109	0	129	15.503876
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Mta1	left	194	9	12	215	90.232558
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Mta1	right	175	9	0	184	95.108696
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Arhgef40	left	112	69	0	181	61.878453
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Arhgef40	right	92	69	0	161	57.142857
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Mbnl2	left	26	129	0	155	16.774194
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Mbnl2	right	30	129	0	159	18.867925
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Sbf1	left	83	1	0	84	98.809524
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Sbf1	right	87	1	0	88	98.863636
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Sptan1	left	108	455	0	563	19.182948
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Sptan1	right	103	455	0	558	18.458781
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Ap1ar	left	57	54	0	111	51.351351
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Ap1ar	right	65	54	0	119	54.621849
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Apba2	left	0	0	0	0	
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Apba2	right	0	0	0	0	
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Fbxo25	left	26	22	1	49	53.061224
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Fbxo25	right	32	22	0	54	59.259259
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Fn1_EDB	left	871	250	0	1121	77.698483
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Fn1_EDB	right	613	250	7	870	70.45977
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Fn1_EDA	left	1358	206	0	1564	86.828645
+heart	Setd2 E12.5 heart	SRR13441172	SAMN17319584	KO	Fn1_EDA	right	1048	206	0	1254	83.572568
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Reps1	left	21	32	1	54	38.888889
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Reps1	right	24	32	1	57	42.105263
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Mta1	left	79	14	10	103	76.699029
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Mta1	right	70	14	0	84	83.333333
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Arhgef40	left	33	15	0	48	68.75
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Arhgef40	right	31	15	0	46	67.391304
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Mbnl2	left	10	24	0	34	29.411765
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Mbnl2	right	16	24	0	40	40
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Sbf1	left	22	0	0	22	100
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Sbf1	right	24	0	0	24	100
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Sptan1	left	46	140	0	186	24.731183
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Sptan1	right	46	140	0	186	24.731183
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Ap1ar	left	17	12	0	29	58.62069
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Ap1ar	right	14	12	0	26	53.846154
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Apba2	left	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Apba2	right	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Fbxo25	left	2	10	0	12	16.666667
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Fbxo25	right	5	10	0	15	33.333333
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Fn1_EDB	left	353	87	0	440	80.227273
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Fn1_EDB	right	272	87	1	360	75.555556
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Fn1_EDA	left	538	112	0	650	82.769231
+heart	Tet2/3 E12.5 heart	SRR8181440	SAMN10414236	control	Fn1_EDA	right	519	112	0	631	82.250396
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Reps1	left	5	26	0	31	16.129032
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Reps1	right	8	26	0	34	23.529412
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Mta1	left	97	5	4	106	91.509434
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Mta1	right	99	5	0	104	95.192308
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Arhgef40	left	78	87	0	165	47.272727
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Arhgef40	right	44	87	0	131	33.587786
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Mbnl2	left	4	19	0	23	17.391304
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Mbnl2	right	32	19	0	51	62.745098
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Sbf1	left	69	0	0	69	100
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Sbf1	right	63	0	15	78	80.769231
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Sptan1	left	151	201	0	352	42.897727
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Sptan1	right	127	201	0	328	38.719512
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Ap1ar	left	29	21	0	50	58
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Ap1ar	right	52	21	0	73	71.232877
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Apba2	left	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Apba2	right	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Fbxo25	left	21	12	0	33	63.636364
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Fbxo25	right	21	12	0	33	63.636364
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Fn1_EDB	left	1190	233	0	1423	83.626142
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Fn1_EDB	right	1108	233	0	1341	82.624907
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Fn1_EDA	left	1239	214	0	1453	85.271851
+heart	Tet2/3 E12.5 heart	SRR8181442	SAMN10414234	KO	Fn1_EDA	right	1314	214	0	1528	85.994764
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Reps1	left	15	33	0	48	31.25
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Reps1	right	23	33	0	56	41.071429
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Mta1	left	102	7	6	115	88.695652
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Mta1	right	87	7	0	94	92.553191
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Arhgef40	left	90	17	0	107	84.11215
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Arhgef40	right	16	17	3	36	44.444444
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Mbnl2	left	24	45	0	69	34.782609
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Mbnl2	right	39	45	7	91	42.857143
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Sbf1	left	33	0	0	33	100
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Sbf1	right	12	0	0	12	100
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Sptan1	left	32	139	0	171	18.71345
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Sptan1	right	44	139	0	183	24.043716
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Ap1ar	left	43	6	0	49	87.755102
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Ap1ar	right	24	6	0	30	80
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Apba2	left	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Apba2	right	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Fbxo25	left	3	1	0	4	75
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Fbxo25	right	3	1	0	4	75
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Fn1_EDB	left	1056	219	0	1275	82.823529
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Fn1_EDB	right	894	219	0	1113	80.32345
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Fn1_EDA	left	1124	146	0	1270	88.503937
+heart	Tet2/3 E12.5 heart	SRR8181441	SAMN10414235	KO	Fn1_EDA	right	1137	146	0	1283	88.620421
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Reps1	left	20	25	1	46	43.478261
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Reps1	right	18	25	0	43	41.860465
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Mta1	left	107	5	10	122	87.704918
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Mta1	right	98	5	0	103	95.145631
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Arhgef40	left	36	23	0	59	61.016949
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Arhgef40	right	29	23	0	52	55.769231
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Mbnl2	left	12	25	0	37	32.432432
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Mbnl2	right	14	25	0	39	35.897436
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Sbf1	left	18	4	0	22	81.818182
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Sbf1	right	28	4	0	32	87.5
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Sptan1	left	70	139	0	209	33.492823
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Sptan1	right	69	139	0	208	33.173077
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Ap1ar	left	23	7	0	30	76.666667
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Ap1ar	right	27	7	0	34	79.411765
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Apba2	left	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Apba2	right	0	0	0	0	
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Fbxo25	left	7	9	0	16	43.75
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Fbxo25	right	5	9	0	14	35.714286
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Fn1_EDB	left	414	103	0	517	80.077369
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Fn1_EDB	right	372	103	2	477	77.987421
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Fn1_EDA	left	611	140	0	751	81.358189
+heart	Tet2/3 E12.5 heart	SRR8181439	SAMN10414237	control	Fn1_EDA	right	603	140	0	743	81.15747
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Reps1	left	2	3	1	6	33.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Reps1	right	10	3	0	13	76.923077
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Mta1	left	32	0	2	34	94.117647
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Mta1	right	3	0	0	3	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Arhgef40	left	4	0	0	4	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Arhgef40	right	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Mbnl2	left	1	5	0	6	16.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Mbnl2	right	0	5	0	5	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Sbf1	left	9	25	0	34	26.470588
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Sbf1	right	8	25	0	33	24.242424
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Sptan1	left	80	1	0	81	98.765432
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Sptan1	right	97	1	0	98	98.979592
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Ap1ar	left	4	9	0	13	30.769231
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Ap1ar	right	2	9	0	11	18.181818
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Apba2	left	32	2	0	34	94.117647
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Apba2	right	31	2	1	34	91.176471
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Fbxo25	left	44	0	0	44	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Fbxo25	right	24	0	0	24	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Fn1_EDB	left	0	2	0	2	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Fn1_EDB	right	0	2	0	2	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Fn1_EDA	left	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328627	SAMN12096445	control	Fn1_EDA	right	1	0	0	1	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Reps1	left	11	4	1	16	68.75
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Reps1	right	12	4	0	16	75
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Mta1	left	54	0	4	58	93.103448
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Mta1	right	10	0	0	10	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Arhgef40	left	5	1	0	6	83.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Arhgef40	right	6	1	0	7	85.714286
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Mbnl2	left	4	6	0	10	40
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Mbnl2	right	3	6	0	9	33.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Sbf1	left	5	25	0	30	16.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Sbf1	right	6	25	0	31	19.354839
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Sptan1	left	90	2	0	92	97.826087
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Sptan1	right	106	2	0	108	98.148148
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Ap1ar	left	1	5	0	6	16.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Ap1ar	right	1	5	0	6	16.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Apba2	left	42	1	0	43	97.674419
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Apba2	right	41	1	0	42	97.619048
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Fbxo25	left	42	3	0	45	93.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Fbxo25	right	31	3	0	34	91.176471
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Fn1_EDB	left	2	1	0	3	66.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Fn1_EDB	right	0	1	0	1	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Fn1_EDA	left	4	1	0	5	80
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328628	SAMN12096444	control	Fn1_EDA	right	1	1	0	2	50
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Reps1	left	4	4	5	13	30.769231
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Reps1	right	12	4	0	16	75
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Mta1	left	53	0	0	53	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Mta1	right	8	0	0	8	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Arhgef40	left	3	0	0	3	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Arhgef40	right	2	0	0	2	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Mbnl2	left	6	23	1	30	20
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Mbnl2	right	5	23	1	29	17.241379
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Sbf1	left	7	34	0	41	17.073171
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Sbf1	right	10	34	0	44	22.727273
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Sptan1	left	137	2	0	139	98.561151
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Sptan1	right	169	2	0	171	98.830409
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Ap1ar	left	6	10	0	16	37.5
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Ap1ar	right	8	10	0	18	44.444444
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Apba2	left	70	5	0	75	93.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Apba2	right	44	5	0	49	89.795918
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Fbxo25	left	36	1	0	37	97.297297
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Fbxo25	right	25	1	0	26	96.153846
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Fn1_EDB	left	0	2	0	2	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Fn1_EDB	right	0	2	0	2	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Fn1_EDA	left	0	5	0	5	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328629	SAMN12096443	control	Fn1_EDA	right	4	5	0	9	44.444444
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Reps1	left	8	1	0	9	88.888889
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Reps1	right	17	1	0	18	94.444444
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Mta1	left	40	0	3	43	93.023256
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Mta1	right	9	0	4	13	69.230769
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Arhgef40	left	4	1	0	5	80
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Arhgef40	right	2	1	0	3	66.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Mbnl2	left	1	1	0	2	50
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Mbnl2	right	1	1	0	2	50
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Sbf1	left	14	18	0	32	43.75
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Sbf1	right	8	18	0	26	30.769231
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Sptan1	left	62	1	0	63	98.412698
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Sptan1	right	79	1	0	80	98.75
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Ap1ar	left	7	6	0	13	53.846154
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Ap1ar	right	5	6	0	11	45.454545
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Apba2	left	22	2	0	24	91.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Apba2	right	20	2	0	22	90.909091
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Fbxo25	left	24	2	0	26	92.307692
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Fbxo25	right	24	2	0	26	92.307692
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Fn1_EDB	left	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Fn1_EDB	right	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Fn1_EDA	left	2	0	0	2	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328630	SAMN12096442	KO	Fn1_EDA	right	1	0	0	1	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Reps1	left	4	1	0	5	80
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Reps1	right	15	1	0	16	93.75
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Mta1	left	31	0	0	31	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Mta1	right	10	0	4	14	71.428571
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Arhgef40	left	14	2	0	16	87.5
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Arhgef40	right	8	2	0	10	80
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Mbnl2	left	0	2	0	2	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Mbnl2	right	1	2	0	3	33.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Sbf1	left	7	11	0	18	38.888889
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Sbf1	right	9	11	0	20	45
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Sptan1	left	22	0	0	22	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Sptan1	right	33	0	0	33	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Ap1ar	left	2	1	0	3	66.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Ap1ar	right	1	1	0	2	50
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Apba2	left	20	2	0	22	90.909091
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Apba2	right	13	2	0	15	86.666667
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Fbxo25	left	40	1	0	41	97.560976
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Fbxo25	right	34	1	0	35	97.142857
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Fn1_EDB	left	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Fn1_EDB	right	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Fn1_EDA	left	0	1	0	1	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328631	SAMN12096441	KO	Fn1_EDA	right	0	1	0	1	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Reps1	left	5	3	1	9	55.555556
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Reps1	right	10	3	0	13	76.923077
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Mta1	left	24	0	1	25	96
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Mta1	right	5	0	1	6	83.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Arhgef40	left	3	4	0	7	42.857143
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Arhgef40	right	4	4	0	8	50
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Mbnl2	left	2	2	0	4	50
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Mbnl2	right	0	2	0	2	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Sbf1	left	7	10	0	17	41.176471
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Sbf1	right	3	10	0	13	23.076923
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Sptan1	left	28	0	0	28	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Sptan1	right	34	0	0	34	100
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Ap1ar	left	2	2	0	4	50
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Ap1ar	right	1	2	0	3	33.333333
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Apba2	left	18	5	0	23	78.26087
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Apba2	right	12	5	0	17	70.588235
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Fbxo25	left	26	2	0	28	92.857143
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Fbxo25	right	29	2	0	31	93.548387
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Fn1_EDB	left	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Fn1_EDB	right	0	0	0	0	
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Fn1_EDA	left	0	2	0	2	0
+kat3_hippocampal	GSE133018 adult hippocampal CBP/p300 deletion	SRR9328632	SAMN12096440	KO	Fn1_EDA	right	0	2	0	2	0

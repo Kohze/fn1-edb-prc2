@@ -1,0 +1,9 @@
+biosample	stage	experiment	bam	url	V0	V95	V120	EDA_left	EDA_right	EDA_skip	phased_fragments
+ENCBS731ALA	embryonic 14.5 days	ENCSR504GEG	ENCFF895NAR	https://encode-public.s3.amazonaws.com/2021/03/15/569d70f5-a547-4a8b-90f2-349538c5f55a/ENCFF895NAR.bam	1	2	103	116	96	11	0
+ENCBS454WSU	embryonic 14.5 days	ENCSR504GEG	ENCFF788BCS	https://encode-public.s3.amazonaws.com/2021/03/15/6d723e9f-7179-492c-95ca-dd6e5925a32a/ENCFF788BCS.bam	1	4	95	60	45	10	0
+ENCBS899UOK	embryonic 15.5 days	ENCSR062VTB	ENCFF501IOH	https://encode-public.s3.amazonaws.com/2021/03/15/485f2a0a-a6e3-469a-9e63-1815059aa4c2/ENCFF501IOH.bam	1	7	216	112	132	22	0
+ENCBS924ZKF	embryonic 15.5 days	ENCSR062VTB	ENCFF013YTL	https://encode-public.s3.amazonaws.com/2021/03/15/465316ea-1269-4d11-83af-aaf21831cd8d/ENCFF013YTL.bam	1	11	202	169	132	23	0
+ENCBS519MUD	embryonic 16.5 days	ENCSR537GNQ	ENCFF009KUL	https://encode-public.s3.amazonaws.com/2021/03/15/9953a362-1929-44d7-ba98-d404e79261cf/ENCFF009KUL.bam	1	9	205	154	115	25	0
+ENCBS529OHA	embryonic 16.5 days	ENCSR537GNQ	ENCFF065GHQ	https://encode-public.s3.amazonaws.com/2021/03/15/0225c30c-9172-4bf2-9bda-2a4c02e95314/ENCFF065GHQ.bam	7	7	233	154	147	19	0
+ENCBS103FKB	postnatal 0 days	ENCSR173PJN	ENCFF142YNH	https://encode-public.s3.amazonaws.com/2021/03/15/6e12fcab-1c9e-4b21-99a6-cf632a19d7cc/ENCFF142YNH.bam	2	15	134	84	72	36	0
+ENCBS540QNA	postnatal 0 days	ENCSR173PJN	ENCFF970YRK	https://encode-public.s3.amazonaws.com/2021/03/15/8755e1fb-fb72-46b8-8d74-7ebd666f1f95/ENCFF970YRK.bam	4	10	141	78	70	30	0

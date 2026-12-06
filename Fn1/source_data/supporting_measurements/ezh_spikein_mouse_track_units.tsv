@@ -1,0 +1,4 @@
+srx	group	discrete_rpm_step	distinct_nonzero_levels	max_deviation_from_integer	effective_mouse_rpm_denominator
+SRX3175990	WT	0.044755202	7	9.0728368e-06	22343771
+SRX3175995	KO	0.192165	5	1.0545926e-05	5203861.2
+SRX3175996	restored	0.072138399	7	1.115443e-05	13862243

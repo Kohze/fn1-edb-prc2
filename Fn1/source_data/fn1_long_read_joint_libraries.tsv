@@ -1,0 +1,107 @@
+file_accession	tissue	stage	biosample	sex	experiment	EDA_skip_EDB_skip	EDA_unresolved_EDB_unresolved	EDA_include_EDB_include	EDA_include_EDB_skip	EDA_include_EDB_unresolved	EDA_skip_EDB_include	EDA_skip_EDB_unresolved	EDA_unresolved_EDB_skip	EDA_unresolved_EDB_include	all_reads	resolved
+ENCFF848AWY	adrenal gland	postnatal 4 days	ENCBS886BLQ	female	ENCSR271ULH	2	14	2	1	4	1	1	0	1	26	6
+ENCFF358LAP	adrenal gland	postnatal 4 days	ENCBS118MVG	female	ENCSR271ULH	0	13	1	0	1	0	0	1	0	16	1
+ENCFF252VXS	adrenal gland	postnatal 4 days	ENCBS886OBH	male	ENCSR512EWP	0	4	1	0	0	0	0	0	0	5	1
+ENCFF493QPL	adrenal gland	postnatal 4 days	ENCBS623ZPY	male	ENCSR512EWP	9	12	0	0	1	1	0	0	0	23	10
+ENCFF815TTD	adrenal gland	postnatal 10 days	ENCBS824HLN	female	ENCSR665XLM	10	21	1	1	1	1	6	0	0	41	13
+ENCFF556CPB	adrenal gland	postnatal 10 days	ENCBS622FYD	female	ENCSR665XLM	6	9	2	1	0	2	0	0	0	20	11
+ENCFF997AID	adrenal gland	postnatal 10 days	ENCBS588OTO	male	ENCSR698DOB	11	6	0	2	1	1	3	0	0	24	14
+ENCFF206GTT	adrenal gland	postnatal 10 days	ENCBS368WXW	male	ENCSR698DOB	18	38	0	0	0	0	4	0	1	61	18
+ENCFF950FUU	adrenal gland	postnatal 14 days	ENCBS479RMT	male	ENCSR454ECK	5	9	1	3	0	1	0	0	0	19	10
+ENCFF485SLV	adrenal gland	postnatal 14 days	ENCBS361GTM	male	ENCSR454ECK	18	16	0	3	0	0	1	0	0	38	21
+ENCFF457ZLE	adrenal gland	postnatal 14 days	ENCBS403EIL	female	ENCSR530ZLE	0	10	0	1	0	0	0	0	0	11	1
+ENCFF766SDP	adrenal gland	postnatal 14 days	ENCBS232UIC	female	ENCSR530ZLE	56	16	0	0	0	1	8	0	0	81	57
+ENCFF142YCU	adrenal gland	postnatal 25 days	ENCBS798KOH	male	ENCSR295PVQ	2	3	0	3	0	0	0	0	0	8	5
+ENCFF782ASR	adrenal gland	postnatal 25 days	ENCBS536PZT	male	ENCSR295PVQ	32	34	0	0	0	0	13	1	0	80	32
+ENCFF654HVZ	adrenal gland	postnatal 25 days	ENCBS430IOM	female	ENCSR893GCO	0	1	0	0	0	0	0	0	0	1	0
+ENCFF445TPE	adrenal gland	postnatal 25 days	ENCBS214IJR	female	ENCSR893GCO	0	0	0	0	0	0	0	0	0	0	0
+ENCFF451OJM	adrenal gland	postnatal 36 days	ENCBS681BGW	female	ENCSR084MKR	1	1	0	0	0	0	0	0	0	2	1
+ENCFF972YXU	adrenal gland	postnatal 36 days	ENCBS668OIM	female	ENCSR084MKR	0	3	0	0	0	0	1	0	0	4	0
+ENCFF057KCX	adrenal gland	postnatal 36 days	ENCBS758KRR	male	ENCSR242UEB	0	0	0	0	0	0	0	0	0	0	0
+ENCFF981JAQ	adrenal gland	postnatal 36 days	ENCBS414TUZ	male	ENCSR242UEB	0	1	0	0	0	0	0	0	0	1	0
+ENCFF304MNF	adrenal gland	adult 2 months	ENCBS110BLI	male	ENCSR649MEZ	3	0	0	0	0	0	0	0	0	3	3
+ENCFF323YYL	adrenal gland	adult 2 months	ENCBS886TIW	male	ENCSR649MEZ	5	0	0	0	1	0	0	0	0	6	5
+ENCFF014FXL	adrenal gland	adult 2 months	ENCBS393LTW	female	ENCSR852HRM	1	4	0	0	0	0	0	0	0	5	1
+ENCFF666CDL	adrenal gland	adult 2 months	ENCBS838VBH	female	ENCSR852HRM	1	2	0	0	0	0	1	0	0	4	1
+ENCFF540ZRA	adrenal gland	adult 18-20 months	ENCBS180MQS	female	ENCSR309XOR	2	2	0	1	0	0	0	0	0	5	3
+ENCFF941ZTS	adrenal gland	adult 18-20 months	ENCBS703MDQ	female	ENCSR309XOR	0	0	0	1	0	0	0	0	0	1	1
+ENCFF527XYZ	adrenal gland	adult 18-20 months	ENCBS999WBI	male	ENCSR885NRP	10	0	0	1	0	0	0	0	0	11	11
+ENCFF354BPX	forelimb	embryonic 11 days	ENCBS084VOL	unknown	ENCSR804QMV	0	15	27	0	4	0	0	0	10	56	27
+ENCFF671GGY	forelimb	embryonic 13 days	ENCBS250SFS	unknown	ENCSR082JMB	0	43	56	2	14	2	0	0	8	125	60
+ENCFF913KDR	gastrocnemius	postnatal 4 days	ENCBS559PTX	female	ENCSR524XLA	52	40	55	42	22	65	14	1	1	292	214
+ENCFF164GGB	gastrocnemius	postnatal 4 days	ENCBS519KGT	female	ENCSR524XLA	9	29	13	4	7	12	7	0	0	81	38
+ENCFF564ISY	gastrocnemius	postnatal 4 days	ENCBS895ZIH	male	ENCSR964OKW	38	28	40	24	11	41	21	2	0	205	143
+ENCFF345NER	gastrocnemius	postnatal 4 days	ENCBS659ATN	male	ENCSR964OKW	22	61	12	16	8	21	14	0	1	155	71
+ENCFF741ONO	gastrocnemius	postnatal 10 days	ENCBS766LFK	male	ENCSR734WEK	40	13	10	12	6	10	6	0	0	97	72
+ENCFF133MIS	gastrocnemius	postnatal 10 days	ENCBS078GAU	male	ENCSR734WEK	7	6	3	2	2	4	3	1	0	28	16
+ENCFF496IBH	gastrocnemius	postnatal 10 days	ENCBS927BKO	female	ENCSR754VEZ	34	17	17	15	4	24	12	1	0	124	90
+ENCFF775FEC	gastrocnemius	postnatal 10 days	ENCBS900JGS	female	ENCSR754VEZ	6	10	1	0	1	2	0	0	0	20	9
+ENCFF050HIC	gastrocnemius	postnatal 14 days	ENCBS340HGO	male	ENCSR402DOZ	10	11	1	5	1	5	2	0	0	35	21
+ENCFF863QXC	gastrocnemius	postnatal 14 days	ENCBS368GVV	male	ENCSR402DOZ	2	1	0	2	0	1	1	0	0	7	5
+ENCFF402TUV	gastrocnemius	postnatal 14 days	ENCBS205QFK	female	ENCSR920WYI	19	7	6	4	1	12	3	0	1	53	41
+ENCFF497FRI	gastrocnemius	postnatal 14 days	ENCBS838OKI	female	ENCSR920WYI	2	10	1	0	1	0	2	0	0	16	3
+ENCFF574THO	gastrocnemius	postnatal 25 days	ENCBS404WDD	male	ENCSR791CDT	19	4	0	4	1	4	2	3	0	37	27
+ENCFF031TYU	gastrocnemius	postnatal 25 days	ENCBS737XNU	male	ENCSR791CDT	0	13	1	0	0	0	0	0	0	14	1
+ENCFF471VHL	gastrocnemius	postnatal 25 days	ENCBS508VOV	female	ENCSR818JQK	18	7	0	3	0	3	2	1	0	34	24
+ENCFF799QVH	gastrocnemius	postnatal 25 days	ENCBS549WDN	female	ENCSR818JQK	6	15	0	0	1	0	3	0	0	25	6
+ENCFF373HEO	gastrocnemius	postnatal 36 days	ENCBS182MGW	male	ENCSR437WYC	7	12	0	2	0	0	2	0	0	23	9
+ENCFF663LKC	gastrocnemius	postnatal 36 days	ENCBS458CJW	male	ENCSR437WYC	1	9	0	0	0	0	0	0	0	10	1
+ENCFF576RFK	gastrocnemius	postnatal 36 days	ENCBS342UJO	female	ENCSR588IRT	7	3	0	0	0	1	1	0	0	12	8
+ENCFF858GHL	gastrocnemius	postnatal 36 days	ENCBS062SUO	female	ENCSR588IRT	1	5	0	0	0	0	1	0	0	7	1
+ENCFF889ILV	gastrocnemius	adult 2 months	ENCBS821KNX	female	ENCSR370BHF	19	10	0	0	0	4	2	0	0	35	23
+ENCFF288WKH	gastrocnemius	adult 2 months	ENCBS523ZPG	female	ENCSR370BHF	15	3	1	1	0	0	3	0	0	23	17
+ENCFF631YRN	gastrocnemius	adult 2 months	ENCBS258UBR	male	ENCSR845IUJ	5	2	0	0	0	0	0	0	0	7	5
+ENCFF350HAC	gastrocnemius	adult 2 months	ENCBS689CSE	male	ENCSR845IUJ	3	2	0	0	1	0	0	0	0	6	3
+ENCFF343FNC	gastrocnemius	adult 18-20 months	ENCBS983BLX	male	ENCSR116DUT	8	2	0	2	0	0	0	0	0	12	10
+ENCFF397MLW	gastrocnemius	adult 18-20 months	ENCBS074HMM	male	ENCSR116DUT	15	3	0	2	0	0	0	0	0	20	17
+ENCFF802BBO	gastrocnemius	adult 18-20 months	ENCBS619XVK	female	ENCSR223AZQ	1	3	0	1	0	0	2	0	0	7	2
+ENCFF314YOZ	gastrocnemius	adult 18-20 months	ENCBS138KFH	female	ENCSR223AZQ	2	2	0	0	0	1	0	0	0	5	3
+ENCFF014ZHD	heart	postnatal 14 days	ENCBS976RBP	female	ENCSR187TGD	22	13	3	6	3	4	1	0	0	52	35
+ENCFF890XGT	heart	postnatal 14 days	ENCBS807VSF	female	ENCSR187TGD	25	7	0	7	2	5	3	0	0	49	37
+ENCFF228ZJD	heart	postnatal 14 days	ENCBS274KEH	male	ENCSR842KTN	20	12	1	5	1	3	5	2	0	49	29
+ENCFF288LNQ	heart	postnatal 14 days	ENCBS306HAS	male	ENCSR842KTN	24	17	3	9	1	5	4	0	0	63	41
+ENCFF338XKM	heart	adult 2 months	ENCBS154PWG	male	ENCSR375EOW	9	2	0	1	1	0	0	0	0	13	10
+ENCFF351OVP	heart	adult 2 months	ENCBS297GPP	male	ENCSR375EOW	6	4	0	3	0	0	0	0	0	13	9
+ENCFF997DFX	heart	adult 2 months	ENCBS759GYL	female	ENCSR938RPH	19	3	0	7	1	1	0	0	0	31	27
+ENCFF100LXH	heart	adult 2 months	ENCBS353NKX	female	ENCSR938RPH	10	0	1	4	1	0	3	0	0	19	15
+ENCFF402AFJ	heart	adult 18-20 months	ENCBS281CBG	female	ENCSR267XBT	1	1	0	0	0	0	0	0	0	2	1
+ENCFF931AJZ	heart	adult 18-20 months	ENCBS007ZPS	female	ENCSR267XBT	1	1	0	0	0	0	1	0	0	3	1
+ENCFF139LZV	heart	adult 18-20 months	ENCBS540JOT	male	ENCSR410XGE	3	3	0	1	0	0	1	0	0	8	4
+ENCFF109GKB	heart	adult 18-20 months	ENCBS897MIA	male	ENCSR410XGE	1	2	0	1	0	0	0	0	0	4	2
+ENCFF854WQB	layer of hippocampus	postnatal 10 days	ENCBS739AAH	female	ENCSR038FOD	4	7	1	5	0	3	2	0	0	22	13
+ENCFF153WGA	layer of hippocampus	postnatal 14 days	ENCBS642ONZ	male	ENCSR026WRM	6	2	0	6	0	1	1	0	0	16	13
+ENCFF057WDB	layer of hippocampus	postnatal 14 days	ENCBS299AJA	male	ENCSR026WRM	4	4	0	5	1	0	0	1	0	15	9
+ENCFF655JBV	layer of hippocampus	postnatal 14 days	ENCBS229LCL	female	ENCSR146ZFC	11	3	0	6	1	0	2	1	0	24	17
+ENCFF965DIE	layer of hippocampus	postnatal 14 days	ENCBS708FHL	female	ENCSR146ZFC	9	0	0	1	0	1	2	0	0	13	11
+ENCFF039HPE	layer of hippocampus	adult 2 months	ENCBS422YFH	female	ENCSR909NPF	3	2	2	3	0	0	0	0	0	10	8
+ENCFF651GOK	layer of hippocampus	adult 2 months	ENCBS912RBR	female	ENCSR909NPF	5	0	0	4	0	0	1	0	0	10	9
+ENCFF592IJK	layer of hippocampus	adult 2 months	ENCBS379YDE	male	ENCSR972DID	12	5	1	6	1	2	1	0	0	28	21
+ENCFF319IBF	layer of hippocampus	adult 2 months	ENCBS762CAG	male	ENCSR972DID	9	1	1	3	0	1	0	0	2	17	14
+ENCFF935JTV	layer of hippocampus	adult 6 months	ENCBS486VZJ	unknown	ENCSR214HSG	0	6	0	0	0	0	2	0	0	8	0
+ENCFF186RJL	layer of hippocampus	adult 6 months	ENCBS864FVU	unknown	ENCSR214HSG	1	7	0	0	1	0	1	0	0	10	1
+ENCFF443ZCJ	layer of hippocampus	adult 6 months	ENCBS604NYS	unknown	ENCSR926OGQ	6	24	1	2	2	3	12	1	1	52	12
+ENCFF502GTH	layer of hippocampus	adult 6 months	ENCBS398AWS	unknown	ENCSR926OGQ	6	11	0	3	3	0	1	1	1	26	9
+ENCFF919ODZ	layer of hippocampus	adult 8 months	ENCBS772JNS	unknown	ENCSR404AEI	2	15	4	2	2	1	5	0	0	31	9
+ENCFF327OGD	layer of hippocampus	adult 8 months	ENCBS329OHE	unknown	ENCSR404AEI	11	18	1	2	5	1	1	1	1	41	15
+ENCFF525CXZ	layer of hippocampus	adult 18-20 months	ENCBS168YXE	male	ENCSR152PAT	3	2	1	1	1	1	0	0	0	9	6
+ENCFF258GUN	layer of hippocampus	adult 18-20 months	ENCBS226ECT	male	ENCSR152PAT	8	4	1	6	0	2	3	0	0	24	17
+ENCFF311PXG	layer of hippocampus	adult 18-20 months	ENCBS528DMR	female	ENCSR472CHU	10	2	1	8	0	2	1	0	1	25	21
+ENCFF649ECV	layer of hippocampus	adult 18-20 months	ENCBS953PDK	female	ENCSR472CHU	6	0	1	4	1	0	1	0	0	13	11
+ENCFF163QYU	left cerebral cortex	postnatal 14 days	ENCBS374ENP	female	ENCSR631KNS	14	4	0	6	0	1	0	0	0	25	21
+ENCFF634WTB	left cerebral cortex	postnatal 14 days	ENCBS120AVS	female	ENCSR631KNS	9	4	0	4	1	0	3	0	0	21	13
+ENCFF708ASP	left cerebral cortex	postnatal 14 days	ENCBS993UDC	male	ENCSR791JQO	6	9	0	3	2	0	2	0	0	22	9
+ENCFF832GTM	left cerebral cortex	postnatal 14 days	ENCBS233WUB	male	ENCSR791JQO	8	8	0	5	1	3	2	0	0	27	16
+ENCFF744IJS	left cerebral cortex	adult 2 months	ENCBS121OPX	female	ENCSR861RCH	9	4	2	5	0	10	1	0	1	32	26
+ENCFF643TOZ	left cerebral cortex	adult 2 months	ENCBS235YYJ	female	ENCSR861RCH	22	2	1	14	0	4	2	1	0	46	41
+ENCFF020CRL	left cerebral cortex	adult 2 months	ENCBS350BQS	male	ENCSR862DMK	15	4	3	9	1	8	2	0	0	42	35
+ENCFF150TSZ	left cerebral cortex	adult 2 months	ENCBS790MBN	male	ENCSR862DMK	12	1	0	3	0	3	0	0	0	19	18
+ENCFF299TEK	left cerebral cortex	adult 6 months	ENCBS668TCF	unknown	ENCSR340GWV	1	7	0	0	0	0	0	0	0	8	1
+ENCFF923XYC	left cerebral cortex	adult 6 months	ENCBS191KAZ	unknown	ENCSR340GWV	0	6	0	0	0	0	1	0	0	7	0
+ENCFF252AIK	left cerebral cortex	adult 6 months	ENCBS375QEH	unknown	ENCSR644GDT	0	2	0	0	0	0	0	0	0	2	0
+ENCFF255IZW	left cerebral cortex	adult 6 months	ENCBS913WLS	unknown	ENCSR644GDT	0	5	0	0	0	0	1	0	2	8	0
+ENCFF206UHR	left cerebral cortex	adult 8 months	ENCBS295DXX	unknown	ENCSR674BKT	0	5	0	0	0	0	0	0	0	5	0
+ENCFF461QSD	left cerebral cortex	adult 8 months	ENCBS255FDH	unknown	ENCSR674BKT	0	5	0	1	0	0	1	1	1	9	1
+ENCFF945DTN	left cerebral cortex	adult 18-20 months	ENCBS833RXG	female	ENCSR550KPM	3	3	0	0	1	1	0	0	0	8	4
+ENCFF731KHM	left cerebral cortex	adult 18-20 months	ENCBS774TTB	female	ENCSR550KPM	1	3	0	1	0	1	2	0	1	9	3
+ENCFF340NTJ	left cerebral cortex	adult 18-20 months	ENCBS972OCB	male	ENCSR628IMW	6	6	0	1	0	3	1	0	0	17	10
+ENCFF368FAO	left cerebral cortex	adult 18-20 months	ENCBS321KXV	male	ENCSR628IMW	7	4	0	1	1	3	3	0	0	19	11

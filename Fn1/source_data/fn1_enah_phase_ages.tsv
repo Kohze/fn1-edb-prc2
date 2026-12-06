@@ -1,0 +1,8 @@
+stage	A	B	both	resolved	all_reads	double_skip_fraction	specimens
+postnatal 4 days	206	259	120	466	733	0.259656652360515	4
+postnatal 10 days	60	71	31	187	269	0.46524064171123	4
+postnatal 14 days	19	26	8	70	111	0.4714285714285714	4
+postnatal 25 days	8	8	1	58	110	0.7413793103448276	4
+postnatal 36 days	2	1	0	19	52	0.8421052631578947	4
+adult 2 months	2	5	1	48	71	0.875	4
+adult 18-20 months	5	1	0	32	44	0.8125	4

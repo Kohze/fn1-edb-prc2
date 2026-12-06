@@ -1,0 +1,5 @@
+exon	model	clone99_minus_WT	libraries	rank
+EDA	day_genotype	0.0287944	18	4
+EDA	day_genotype_regulators	0.0334537	18	6
+EDB	day_genotype	-0.142722	18	4
+EDB	day_genotype_regulators	-0.121915	18	6

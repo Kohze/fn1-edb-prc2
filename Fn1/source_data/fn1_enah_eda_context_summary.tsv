@@ -1,0 +1,9 @@
+caliper_pp	depth_matched	genes	overshoots	at_least_EDA	median_weaker_residual
+2.5	False	0	0	0	
+5.0	False	0	0	0	
+7.5	False	7	3	0	-2.0733100041035186
+10.0	False	18	6	0	-0.6751050004292125
+2.5	True	0	0	0	
+5.0	True	0	0	0	
+7.5	True	0	0	0	
+10.0	True	4	0	0	-2.107118291798052

@@ -1,0 +1,10 @@
+chromosome	start	end	strand	role	sample	run	reads
+chr1	71612651	71613762	-	left inclusion	RNA-Seq-mES-EPOP-KO	SRR3085652	36
+chr1	71612651	71615359	-	skip	RNA-Seq-mES-EPOP-KO	SRR3085652	33
+chr1	71614036	71615359	-	right inclusion	RNA-Seq-mES-EPOP-KO	SRR3085652	16
+chr1	71612651	71613762	-	left inclusion	RNA-Seq-mES-RescueWT	SRR3085653	37
+chr1	71612651	71615359	-	skip	RNA-Seq-mES-RescueWT	SRR3085653	9
+chr1	71614036	71615359	-	right inclusion	RNA-Seq-mES-RescueWT	SRR3085653	22
+chr1	71612651	71613762	-	left inclusion	RNA-Seq-mES-RescueL40A	SRR3085654	45
+chr1	71612651	71615359	-	skip	RNA-Seq-mES-RescueL40A	SRR3085654	21
+chr1	71614036	71615359	-	right inclusion	RNA-Seq-mES-RescueL40A	SRR3085654	5

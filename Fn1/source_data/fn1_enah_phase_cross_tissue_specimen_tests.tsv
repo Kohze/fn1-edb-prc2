@@ -1,0 +1,15 @@
+tissue	early	completion	biosamples	difference_points	one_sided_p	allocations
+adrenal gland	postnatal 4 days	least favorable	8	-23.96390746934225	0.8888888888888888	36
+adrenal gland	postnatal 4 days	most favorable	8	84.12764771460424	0.027777777777777776	36
+adrenal gland	postnatal 14 days	least favorable	8	-31.78266583968338	0.8888888888888888	36
+adrenal gland	postnatal 14 days	most favorable	8	60.12833008447044	0.027777777777777776	36
+gastrocnemius	postnatal 4 days	least favorable	8	10.684251634751963	0.1388888888888889	36
+gastrocnemius	postnatal 4 days	most favorable	8	75.38991142217628	0.027777777777777776	36
+gastrocnemius	postnatal 14 days	least favorable	8	-6.035611742646196	0.75	36
+gastrocnemius	postnatal 14 days	most favorable	8	64.42929899605454	0.027777777777777776	36
+heart	postnatal 14 days	least favorable	8	-15.593307977494252	1.0	36
+heart	postnatal 14 days	most favorable	8	32.1718977521791	0.027777777777777776	36
+layer of hippocampus	postnatal 14 days	least favorable	8	-23.975099655246723	1.0	36
+layer of hippocampus	postnatal 14 days	most favorable	8	13.469618616677447	0.1111111111111111	36
+left cerebral cortex	postnatal 14 days	least favorable	8	-29.32665068055514	1.0	36
+left cerebral cortex	postnatal 14 days	most favorable	8	16.276801261498054	0.05555555555555555	36

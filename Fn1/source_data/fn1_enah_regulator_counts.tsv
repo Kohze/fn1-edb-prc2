@@ -1,0 +1,64 @@
+gene	gsm	title	genotype	url	raw	normalized
+Rbfox1	GSM2779251	Ezh1WT_Ezh2WT_replic1_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779251/suppl/GSM2779251_htseq-count_ffr1.tabular.txt.gz	0	0.0
+Rbfox2	GSM2779251	Ezh1WT_Ezh2WT_replic1_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779251/suppl/GSM2779251_htseq-count_ffr1.tabular.txt.gz	2723	3948.751556443278
+Rbfox3	GSM2779251	Ezh1WT_Ezh2WT_replic1_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779251/suppl/GSM2779251_htseq-count_ffr1.tabular.txt.gz	2	2.9002949367927124
+Esrp1	GSM2779251	Ezh1WT_Ezh2WT_replic1_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779251/suppl/GSM2779251_htseq-count_ffr1.tabular.txt.gz	77	111.66135506651943
+Esrp2	GSM2779251	Ezh1WT_Ezh2WT_replic1_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779251/suppl/GSM2779251_htseq-count_ffr1.tabular.txt.gz	120	174.01769620756275
+Enah	GSM2779251	Ezh1WT_Ezh2WT_replic1_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779251/suppl/GSM2779251_htseq-count_ffr1.tabular.txt.gz	7652	11096.528428168918
+Fn1	GSM2779251	Ezh1WT_Ezh2WT_replic1_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779251/suppl/GSM2779251_htseq-count_ffr1.tabular.txt.gz	52887	76693.9491610781
+Rbfox1	GSM2779252	Ezh1WT_Ezh2WT_replic2_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779252/suppl/GSM2779252_htseq-count_ffr2.tabular.txt.gz	1	0.9796424422642829
+Rbfox2	GSM2779252	Ezh1WT_Ezh2WT_replic2_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779252/suppl/GSM2779252_htseq-count_ffr2.tabular.txt.gz	3809	3731.458062584654
+Rbfox3	GSM2779252	Ezh1WT_Ezh2WT_replic2_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779252/suppl/GSM2779252_htseq-count_ffr2.tabular.txt.gz	3	2.938927326792849
+Esrp1	GSM2779252	Ezh1WT_Ezh2WT_replic2_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779252/suppl/GSM2779252_htseq-count_ffr2.tabular.txt.gz	102	99.92352911095686
+Esrp2	GSM2779252	Ezh1WT_Ezh2WT_replic2_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779252/suppl/GSM2779252_htseq-count_ffr2.tabular.txt.gz	166	162.62064541587097
+Enah	GSM2779252	Ezh1WT_Ezh2WT_replic2_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779252/suppl/GSM2779252_htseq-count_ffr2.tabular.txt.gz	10924	10701.614039295027
+Fn1	GSM2779252	Ezh1WT_Ezh2WT_replic2_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779252/suppl/GSM2779252_htseq-count_ffr2.tabular.txt.gz	71398	69944.51109278527
+Rbfox1	GSM2779253	Ezh1WT_Ezh2WT_replic3_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779253/suppl/GSM2779253_htseq-count_ffr3.tabular.txt.gz	1	1.0855830350033548
+Rbfox2	GSM2779253	Ezh1WT_Ezh2WT_replic3_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779253/suppl/GSM2779253_htseq-count_ffr3.tabular.txt.gz	3602	3910.270092082084
+Rbfox3	GSM2779253	Ezh1WT_Ezh2WT_replic3_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779253/suppl/GSM2779253_htseq-count_ffr3.tabular.txt.gz	1	1.0855830350033548
+Esrp1	GSM2779253	Ezh1WT_Ezh2WT_replic3_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779253/suppl/GSM2779253_htseq-count_ffr3.tabular.txt.gz	88	95.53130708029522
+Esrp2	GSM2779253	Ezh1WT_Ezh2WT_replic3_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779253/suppl/GSM2779253_htseq-count_ffr3.tabular.txt.gz	143	155.23837400547973
+Enah	GSM2779253	Ezh1WT_Ezh2WT_replic3_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779253/suppl/GSM2779253_htseq-count_ffr3.tabular.txt.gz	10394	11283.55006582487
+Fn1	GSM2779253	Ezh1WT_Ezh2WT_replic3_RNAseq	WT	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779253/suppl/GSM2779253_htseq-count_ffr3.tabular.txt.gz	65690	71311.94956937038
+Rbfox1	GSM2779254	Ezh1KO_Ezh2KO_replic1_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779254/suppl/GSM2779254_htseq-count_dKO18r1.tabular.txt.gz	1	1.5605788299241865
+Rbfox2	GSM2779254	Ezh1KO_Ezh2KO_replic1_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779254/suppl/GSM2779254_htseq-count_dKO18r1.tabular.txt.gz	1495	2333.0653507366587
+Rbfox3	GSM2779254	Ezh1KO_Ezh2KO_replic1_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779254/suppl/GSM2779254_htseq-count_dKO18r1.tabular.txt.gz	8	12.484630639393492
+Esrp1	GSM2779254	Ezh1KO_Ezh2KO_replic1_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779254/suppl/GSM2779254_htseq-count_dKO18r1.tabular.txt.gz	508	792.7740456014867
+Esrp2	GSM2779254	Ezh1KO_Ezh2KO_replic1_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779254/suppl/GSM2779254_htseq-count_dKO18r1.tabular.txt.gz	142	221.60219384923448
+Enah	GSM2779254	Ezh1KO_Ezh2KO_replic1_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779254/suppl/GSM2779254_htseq-count_dKO18r1.tabular.txt.gz	4271	6665.232182606201
+Fn1	GSM2779254	Ezh1KO_Ezh2KO_replic1_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779254/suppl/GSM2779254_htseq-count_dKO18r1.tabular.txt.gz	25413	39658.989804863355
+Rbfox1	GSM2779255	Ezh1KO_Ezh2KO_replic2_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779255/suppl/GSM2779255_htseq-count_dKO18r2.tabular.txt.gz	10	8.872217794492643
+Rbfox2	GSM2779255	Ezh1KO_Ezh2KO_replic2_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779255/suppl/GSM2779255_htseq-count_dKO18r2.tabular.txt.gz	2966	2631.4997978465176
+Rbfox3	GSM2779255	Ezh1KO_Ezh2KO_replic2_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779255/suppl/GSM2779255_htseq-count_dKO18r2.tabular.txt.gz	10	8.872217794492643
+Esrp1	GSM2779255	Ezh1KO_Ezh2KO_replic2_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779255/suppl/GSM2779255_htseq-count_dKO18r2.tabular.txt.gz	968	858.8306825068878
+Esrp2	GSM2779255	Ezh1KO_Ezh2KO_replic2_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779255/suppl/GSM2779255_htseq-count_dKO18r2.tabular.txt.gz	285	252.85820714304032
+Enah	GSM2779255	Ezh1KO_Ezh2KO_replic2_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779255/suppl/GSM2779255_htseq-count_dKO18r2.tabular.txt.gz	8126	7209.564179804722
+Fn1	GSM2779255	Ezh1KO_Ezh2KO_replic2_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779255/suppl/GSM2779255_htseq-count_dKO18r2.tabular.txt.gz	55817	49522.05806351958
+Rbfox1	GSM2779256	Ezh1KO_Ezh2KO_replic3_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779256/suppl/GSM2779256_htseq-count_dKO18r3.tabular.txt.gz	6	5.03425221301532
+Rbfox2	GSM2779256	Ezh1KO_Ezh2KO_replic3_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779256/suppl/GSM2779256_htseq-count_dKO18r3.tabular.txt.gz	3011	2526.3555688981883
+Rbfox3	GSM2779256	Ezh1KO_Ezh2KO_replic3_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779256/suppl/GSM2779256_htseq-count_dKO18r3.tabular.txt.gz	14	11.746588497035749
+Esrp1	GSM2779256	Ezh1KO_Ezh2KO_replic3_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779256/suppl/GSM2779256_htseq-count_dKO18r3.tabular.txt.gz	784	657.808955834002
+Esrp2	GSM2779256	Ezh1KO_Ezh2KO_replic3_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779256/suppl/GSM2779256_htseq-count_dKO18r3.tabular.txt.gz	353	296.1818385324014
+Enah	GSM2779256	Ezh1KO_Ezh2KO_replic3_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779256/suppl/GSM2779256_htseq-count_dKO18r3.tabular.txt.gz	8398	7046.275014150444
+Fn1	GSM2779256	Ezh1KO_Ezh2KO_replic3_RNAseq	Ezh1/Ezh2 dKO	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779256/suppl/GSM2779256_htseq-count_dKO18r3.tabular.txt.gz	44887	37662.07984760312
+Rbfox1	GSM2779257	Ezh2rescue_replic1_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779257/suppl/GSM2779257_htseq-count_WTr1.tabular.txt.gz	2	1.217731263149595
+Rbfox2	GSM2779257	Ezh2rescue_replic1_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779257/suppl/GSM2779257_htseq-count_WTr1.tabular.txt.gz	5624	3424.260311976661
+Rbfox3	GSM2779257	Ezh2rescue_replic1_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779257/suppl/GSM2779257_htseq-count_WTr1.tabular.txt.gz	5	3.0443281578739874
+Esrp1	GSM2779257	Ezh2rescue_replic1_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779257/suppl/GSM2779257_htseq-count_WTr1.tabular.txt.gz	104	63.32202568377893
+Esrp2	GSM2779257	Ezh2rescue_replic1_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779257/suppl/GSM2779257_htseq-count_WTr1.tabular.txt.gz	314	191.18380831448638
+Enah	GSM2779257	Ezh2rescue_replic1_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779257/suppl/GSM2779257_htseq-count_WTr1.tabular.txt.gz	14064	8563.08624246795
+Fn1	GSM2779257	Ezh2rescue_replic1_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779257/suppl/GSM2779257_htseq-count_WTr1.tabular.txt.gz	118891	72388.64380355924
+Rbfox1	GSM2779258	Ezh2rescue_replic2_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779258/suppl/GSM2779258_htseq-count_WTr2.tabular.txt.gz	0	0.0
+Rbfox2	GSM2779258	Ezh2rescue_replic2_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779258/suppl/GSM2779258_htseq-count_WTr2.tabular.txt.gz	3588	3574.0138117504766
+Rbfox3	GSM2779258	Ezh2rescue_replic2_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779258/suppl/GSM2779258_htseq-count_WTr2.tabular.txt.gz	9	8.964917588002868
+Esrp1	GSM2779258	Ezh2rescue_replic2_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779258/suppl/GSM2779258_htseq-count_WTr2.tabular.txt.gz	70	69.72713679557786
+Esrp2	GSM2779258	Ezh2rescue_replic2_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779258/suppl/GSM2779258_htseq-count_WTr2.tabular.txt.gz	194	193.24377911917293
+Enah	GSM2779258	Ezh2rescue_replic2_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779258/suppl/GSM2779258_htseq-count_WTr2.tabular.txt.gz	8577	8543.566461366734
+Fn1	GSM2779258	Ezh2rescue_replic2_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779258/suppl/GSM2779258_htseq-count_WTr2.tabular.txt.gz	83144	82819.90088187894
+Rbfox1	GSM2779259	Ezh2rescue_replic3_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779259/suppl/GSM2779259_htseq-count_WTr3.tabular.txt.gz	2	1.8406037180195103
+Rbfox2	GSM2779259	Ezh2rescue_replic3_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779259/suppl/GSM2779259_htseq-count_WTr3.tabular.txt.gz	3794	3491.625253083011
+Rbfox3	GSM2779259	Ezh2rescue_replic3_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779259/suppl/GSM2779259_htseq-count_WTr3.tabular.txt.gz	6	5.521811154058531
+Esrp1	GSM2779259	Ezh2rescue_replic3_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779259/suppl/GSM2779259_htseq-count_WTr3.tabular.txt.gz	70	64.42113013068287
+Esrp2	GSM2779259	Ezh2rescue_replic3_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779259/suppl/GSM2779259_htseq-count_WTr3.tabular.txt.gz	192	176.697956929873
+Enah	GSM2779259	Ezh2rescue_replic3_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779259/suppl/GSM2779259_htseq-count_WTr3.tabular.txt.gz	9791	9010.675501564514
+Fn1	GSM2779259	Ezh2rescue_replic3_RNAseq	EZH2 rescue	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2779nnn/GSM2779259/suppl/GSM2779259_htseq-count_WTr3.tabular.txt.gz	81066	74605.19050248481

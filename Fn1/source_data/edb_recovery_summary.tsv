@@ -1,0 +1,3 @@
+study	baseline	loss	endpoint	edb_recovered_percent	omission_min	omission_max	loss_minus_baseline_edb_minus_eda_pp	extreme_assignments	all_assignments	two_sided_p
+GSE103685	WT	EzhDKO	addback	95.88391783	87.29620124	105.5647091	-14.87083643	2	20	0.1
+GSE305055	mock	aux	wash	25.66640162	18.63761563	32.33080619	-45.57869189	2	20	0.1

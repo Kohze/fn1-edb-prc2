@@ -1,0 +1,4 @@
+srx	gsm	group	track	discrete_rpm_step	fly_denominator
+SRX3175990	GSM2779189	WT	https://chip-atlas.dbcls.jp/data/mm10/eachData/bw/SRX3175990.bw	0.044755202	1697324
+SRX3175995	GSM2779194	KO	https://chip-atlas.dbcls.jp/data/mm10/eachData/bw/SRX3175995.bw	0.192165	6679823
+SRX3175996	GSM2779195	restored	https://chip-atlas.dbcls.jp/data/mm10/eachData/bw/SRX3175996.bw	0.072138399	885772

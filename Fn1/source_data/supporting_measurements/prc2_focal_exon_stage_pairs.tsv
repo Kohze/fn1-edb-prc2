@@ -1,0 +1,255 @@
+gene	tissue	early	late	supported	early_model	late_model	early_route	late_route	left_change	right_change	min_depth	min_lead
+Fn1	embryonic facial prominence	10.5	11.5	False	Fn1-201	Fn1-202	include	unassigned	2.5549925	2.297687	45	1.5563767
+Fn1	embryonic facial prominence	10.5	12.5	False	Fn1-201	Fn1-201	include	include	3.330341	2.9043665	132	21.755623
+Fn1	embryonic facial prominence	10.5	13.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	2.866089	2.5270285	85	0.689571
+Fn1	embryonic facial prominence	10.5	15.5	False	Fn1-201	Fn1-201	include	include	-2.688204	-4.148981	132	1.1375832
+Fn1	embryonic facial prominence	11.5	12.5	False	Fn1-202	Fn1-201	unassigned	include	0.7753485	0.6066795	45	1.5563767
+Fn1	embryonic facial prominence	11.5	13.5	False	Fn1-202	Fn1-201,Fn1-202	unassigned	include,unassigned	0.3110965	0.2293415	45	0.689571
+Fn1	embryonic facial prominence	11.5	15.5	False	Fn1-202	Fn1-201	unassigned	include	-5.2431965	-6.446668	45	1.1375832
+Fn1	embryonic facial prominence	12.5	13.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-0.464252	-0.377338	85	0.689571
+Fn1	embryonic facial prominence	12.5	15.5	False	Fn1-201	Fn1-201	include	include	-6.018545	-7.0533475	143	1.1375832
+Fn1	embryonic facial prominence	13.5	15.5	False	Fn1-201,Fn1-202	Fn1-201	include,unassigned	include	-5.554293	-6.6760095	85	0.689571
+Fn1	forebrain	10.5	11.5	False	Fn1-201	Fn1-201	include	include	-3.979067	-1.4228255	52	12.247123
+Fn1	forebrain	10.5	12.5	False	Fn1-201	Fn1-201	include	include	0.077078	0.0493965	75	20.677922
+Fn1	forebrain	10.5	13.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-10.194786	-13.605365	15	0.55939454
+Fn1	forebrain	10.5	14.5	False	Fn1-201	Fn1-202	include	unassigned	-23.610935	-23.36727	10	0.3190358
+Fn1	forebrain	10.5	15.5	False	Fn1-201	Fn1-201	include	include	-7.362356	-16.641079	16	5.778781
+Fn1	forebrain	10.5	16.5	False	Fn1-201	Fn1-201	include	include	-33.547443	-26.187782	25	5.9377452
+Fn1	forebrain	11.5	12.5	False	Fn1-201	Fn1-201	include	include	4.056145	1.472222	52	12.247123
+Fn1	forebrain	11.5	13.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-6.215719	-12.18254	15	0.55939454
+Fn1	forebrain	11.5	14.5	False	Fn1-201	Fn1-202	include	unassigned	-19.631868	-21.944445	10	0.3190358
+Fn1	forebrain	11.5	15.5	False	Fn1-201	Fn1-201	include	include	-3.383289	-15.218254	16	5.778781
+Fn1	forebrain	11.5	16.5	False	Fn1-201	Fn1-201	include	include	-29.568376	-24.764957	25	5.9377452
+Fn1	forebrain	12.5	13.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-10.271864	-13.654762	15	0.55939454
+Fn1	forebrain	12.5	14.5	False	Fn1-201	Fn1-202	include	unassigned	-23.688013	-23.416666	10	0.3190358
+Fn1	forebrain	12.5	15.5	False	Fn1-201	Fn1-201	include	include	-7.439434	-16.690476	16	5.778781
+Fn1	forebrain	12.5	16.5	False	Fn1-201	Fn1-201	include	include	-33.624521	-26.237179	25	5.9377452
+Fn1	forebrain	13.5	14.5	False	Fn1-201,Fn1-202	Fn1-202	include,unassigned	unassigned	-13.41615	-9.7619045	10	0.3190358
+Fn1	forebrain	13.5	15.5	False	Fn1-201,Fn1-202	Fn1-201	include,unassigned	include	2.83243	-3.035714	15	0.55939454
+Fn1	forebrain	13.5	16.5	False	Fn1-201,Fn1-202	Fn1-201	include,unassigned	include	-23.352657	-12.582417	15	0.55939454
+Fn1	forebrain	14.5	15.5	False	Fn1-202	Fn1-201	unassigned	include	16.248579	6.7261905	10	0.3190358
+Fn1	forebrain	14.5	16.5	False	Fn1-202	Fn1-201	unassigned	include	-9.9365075	-2.8205125	10	0.3190358
+Fn1	forebrain	15.5	16.5	False	Fn1-201	Fn1-201	include	include	-26.185087	-9.546703	16	5.778781
+Fn1	heart	10.5	11.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-7.3898055	-7.045628	170	7.2373347
+Fn1	heart	10.5	12.5	False	Fn1-201	Fn1-201	include	include	-5.89903	-4.8166435	415	16.855439
+Fn1	heart	10.5	13.5	False	Fn1-201	Fn1-201	include	include	-6.400528	-7.4228245	205	3.9806073
+Fn1	heart	10.5	15.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-12.52629	-12.406456	149	3.2000638
+Fn1	heart	10.5	16.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-19.710598	-19.25445	150	2.5037131
+Fn1	heart	11.5	12.5	False	Fn1-201,Fn1-202	Fn1-201	include,unassigned	include	1.4907755	2.2289845	170	7.2373347
+Fn1	heart	11.5	13.5	False	Fn1-201,Fn1-202	Fn1-201	include,unassigned	include	0.9892775	-0.3771965	170	3.9806073
+Fn1	heart	11.5	15.5	False	Fn1-201,Fn1-202	Fn1-201,Fn1-202	include,unassigned	include,unassigned	-5.1364845	-5.360828	149	3.2000638
+Fn1	heart	11.5	16.5	False	Fn1-201,Fn1-202	Fn1-201,Fn1-202	include,unassigned	include,unassigned	-12.320792	-12.208823	150	2.5037131
+Fn1	heart	12.5	13.5	False	Fn1-201	Fn1-201	include	include	-0.501498	-2.606181	205	3.9806073
+Fn1	heart	12.5	15.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-6.62726	-7.5898125	149	3.2000638
+Fn1	heart	12.5	16.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-13.811568	-14.437807	150	2.5037131
+Fn1	heart	13.5	15.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-6.125762	-4.9836315	149	3.2000638
+Fn1	heart	13.5	16.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-13.31007	-11.831626	150	2.5037131
+Fn1	heart	15.5	16.5	False	Fn1-201,Fn1-202	Fn1-201,Fn1-202	include,unassigned	include,unassigned	-7.184308	-6.8479945	149	2.5037131
+Fn1	hindbrain	10.5	11.5	False	Fn1-201	Fn1-202	include	unassigned	0.8706565	4.266528	21	3.4440772
+Fn1	hindbrain	10.5	12.5	False	Fn1-201	Fn1-201	include	include	4.840813	5.8586175	101	18.831494
+Fn1	hindbrain	10.5	13.5	False	Fn1-201	Fn1-201	include	include	0.173367	-2.4914165	20	3.5175879
+Fn1	hindbrain	10.5	14.5	False	Fn1-201	Fn1-201	include	include	-32.998518	-37.33816	27	8.8612515
+Fn1	hindbrain	10.5	15.5	False	Fn1-201	Fn1-201	include	include	-21.034844	-22.050173	47	9.6147048
+Fn1	hindbrain	10.5	16.5	False	Fn1-201	Fn1-201	include	include	-22.38794	-23.909091	23	0.091407678
+Fn1	hindbrain	11.5	12.5	False	Fn1-202	Fn1-201	unassigned	include	3.9701565	1.5920895	21	3.4440772
+Fn1	hindbrain	11.5	13.5	False	Fn1-202	Fn1-201	unassigned	include	-0.6972895	-6.7579445	20	3.4440772
+Fn1	hindbrain	11.5	14.5	False	Fn1-202	Fn1-201	unassigned	include	-33.869174	-41.604688	21	3.4440772
+Fn1	hindbrain	11.5	15.5	False	Fn1-202	Fn1-201	unassigned	include	-21.905501	-26.316701	21	3.4440772
+Fn1	hindbrain	11.5	16.5	False	Fn1-202	Fn1-201	unassigned	include	-23.258597	-28.175619	21	0.091407678
+Fn1	hindbrain	12.5	13.5	False	Fn1-201	Fn1-201	include	include	-4.667446	-8.350034	20	3.5175879
+Fn1	hindbrain	12.5	14.5	False	Fn1-201	Fn1-201	include	include	-37.839331	-43.196777	27	8.8612515
+Fn1	hindbrain	12.5	15.5	False	Fn1-201	Fn1-201	include	include	-25.875657	-27.90879	47	9.6147048
+Fn1	hindbrain	12.5	16.5	False	Fn1-201	Fn1-201	include	include	-27.228753	-29.767708	23	0.091407678
+Fn1	hindbrain	13.5	14.5	False	Fn1-201	Fn1-201	include	include	-33.171885	-34.846744	20	3.5175879
+Fn1	hindbrain	13.5	15.5	False	Fn1-201	Fn1-201	include	include	-21.208211	-19.558757	20	3.5175879
+Fn1	hindbrain	13.5	16.5	False	Fn1-201	Fn1-201	include	include	-22.561307	-21.417674	20	0.091407678
+Fn1	hindbrain	14.5	15.5	False	Fn1-201	Fn1-201	include	include	11.963673	15.287987	27	8.8612515
+Fn1	hindbrain	14.5	16.5	False	Fn1-201	Fn1-201	include	include	10.610577	13.429069	23	0.091407678
+Fn1	hindbrain	15.5	16.5	False	Fn1-201	Fn1-201	include	include	-1.3530965	-1.8589175	23	0.091407678
+Fn1	intestine	15.5	16.5	False	Fn1-201,Fn1-202	Fn1-201,Fn1-202	include,unassigned	include,unassigned	-7.129944	-6.493369	55	1.3749001
+Fn1	kidney	15.5	16.5	False	Fn1-201	Fn1-201	include	include	-7.2087295	-7.1743855	124	12.51386
+Fn1	limb	10.5	11.5	False	Fn1-201	Fn1-201	include	include	-0.75686	-0.0540575	89	3.1010394
+Fn1	limb	10.5	12.5	False	Fn1-201	Fn1-201	include	include	3.161371	3.974895	113	21.406974
+Fn1	limb	10.5	13.5	False	Fn1-201	Fn1-201	include	include	1.9385855	2.420126	113	1.8979972
+Fn1	limb	10.5	14.5	False	Fn1-201	Fn1-201	include	include	-2.3123775	-2.006626	113	0.17818959
+Fn1	limb	10.5	15.5	False	Fn1-201	Fn1-201	include	include	-10.011825	-10.191427	113	6.7453626
+Fn1	limb	11.5	12.5	False	Fn1-201	Fn1-201	include	include	3.918231	4.0289525	89	3.1010394
+Fn1	limb	11.5	13.5	False	Fn1-201	Fn1-201	include	include	2.6954455	2.4741835	89	1.8979972
+Fn1	limb	11.5	14.5	False	Fn1-201	Fn1-201	include	include	-1.5555175	-1.9525685	89	0.17818959
+Fn1	limb	11.5	15.5	False	Fn1-201	Fn1-201	include	include	-9.254965	-10.137369	89	3.1010394
+Fn1	limb	12.5	13.5	False	Fn1-201	Fn1-201	include	include	-1.2227855	-1.554769	125	1.8979972
+Fn1	limb	12.5	14.5	False	Fn1-201	Fn1-201	include	include	-5.4737485	-5.981521	125	0.17818959
+Fn1	limb	12.5	15.5	False	Fn1-201	Fn1-201	include	include	-13.173196	-14.166322	125	6.7453626
+Fn1	limb	13.5	14.5	False	Fn1-201	Fn1-201	include	include	-4.250963	-4.426752	126	0.17818959
+Fn1	limb	13.5	15.5	False	Fn1-201	Fn1-201	include	include	-11.950411	-12.611553	126	1.8979972
+Fn1	limb	14.5	15.5	False	Fn1-201	Fn1-201	include	include	-7.6994475	-8.184801	134	0.17818959
+Fn1	liver	11.5	12.5	False	Fn1-201	Fn1-201	include	include	-3.521121	-4.6676385	104	0.89524319
+Fn1	liver	11.5	13.5	False	Fn1-201	Fn1-202	include	unassigned	-17.573529	-26.829228	47	7.817997
+Fn1	liver	11.5	15.5	False	Fn1-201	Fn1-202	include	unassigned	-37.697667	-38.16534	153	7.817997
+Fn1	liver	11.5	16.5	False	Fn1-201	Fn1-202	include	unassigned	-41.707375	-45.208568	153	4.292477
+Fn1	liver	12.5	13.5	False	Fn1-201	Fn1-202	include	unassigned	-14.052408	-22.161589	47	0.89524319
+Fn1	liver	12.5	15.5	False	Fn1-201	Fn1-202	include	unassigned	-34.176547	-33.497701	104	0.89524319
+Fn1	liver	12.5	16.5	False	Fn1-201	Fn1-202	include	unassigned	-38.186254	-40.54093	104	0.89524319
+Fn1	liver	13.5	15.5	False	Fn1-202	Fn1-202	unassigned	unassigned	-20.124138	-11.336112	47	10.665434
+Fn1	liver	13.5	16.5	False	Fn1-202	Fn1-202	unassigned	unassigned	-24.133845	-18.379341	47	4.292477
+Fn1	liver	15.5	16.5	False	Fn1-202	Fn1-202	unassigned	unassigned	-4.009707	-7.043229	215	4.292477
+Fn1	lung	15.5	16.5	False	Fn1-201,Fn1-202	Fn1-202	include,unassigned	unassigned	-16.202732	-14.163428	115	0.6273026
+Fn1	midbrain	10.5	11.5	False	Fn1-201	Fn1-202	include	unassigned	-5.138889	-4.9799495	35	4.0471425
+Fn1	midbrain	10.5	12.5	False	Fn1-201	Fn1-201	include	include	2.315587	-1.367171	82	14.962703
+Fn1	midbrain	10.5	13.5	False	Fn1-201	Fn1-201	include	include	-17.811369	-16.169666	25	2.9379761
+Fn1	midbrain	10.5	14.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-35.555555	-34.11411	8	4.5055821
+Fn1	midbrain	10.5	15.5	False	Fn1-201	Fn1-201	include	include	-11.195978	-16.090556	31	10.610611
+Fn1	midbrain	10.5	16.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-10.071685	-26.449114	14	0.086206897
+Fn1	midbrain	11.5	12.5	False	Fn1-202	Fn1-201	unassigned	include	7.454476	3.6127785	35	4.0471425
+Fn1	midbrain	11.5	13.5	False	Fn1-202	Fn1-201	unassigned	include	-12.67248	-11.189716	25	2.9379761
+Fn1	midbrain	11.5	14.5	False	Fn1-202	Fn1-201,Fn1-202	unassigned	include,unassigned	-30.416666	-29.134161	8	4.0471425
+Fn1	midbrain	11.5	15.5	False	Fn1-202	Fn1-201	unassigned	include	-6.0570895	-11.110607	31	4.0471425
+Fn1	midbrain	11.5	16.5	False	Fn1-202	Fn1-201,Fn1-202	unassigned	include,unassigned	-4.9327955	-21.469165	14	0.086206897
+Fn1	midbrain	12.5	13.5	False	Fn1-201	Fn1-201	include	include	-20.126956	-14.802495	25	2.9379761
+Fn1	midbrain	12.5	14.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-37.871142	-32.746939	8	4.5055821
+Fn1	midbrain	12.5	15.5	False	Fn1-201	Fn1-201	include	include	-13.511565	-14.723385	31	10.610611
+Fn1	midbrain	12.5	16.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-12.387271	-25.081943	14	0.086206897
+Fn1	midbrain	13.5	14.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-17.744186	-17.944445	8	2.9379761
+Fn1	midbrain	13.5	15.5	False	Fn1-201	Fn1-201	include	include	6.615391	0.0791095	25	2.9379761
+Fn1	midbrain	13.5	16.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	7.739685	-10.279449	14	0.086206897
+Fn1	midbrain	14.5	15.5	False	Fn1-201,Fn1-202	Fn1-201	include,unassigned	include	24.359577	18.023554	8	4.5055821
+Fn1	midbrain	14.5	16.5	False	Fn1-201,Fn1-202	Fn1-201,Fn1-202	include,unassigned	include,unassigned	25.483871	7.664996	8	0.086206897
+Fn1	midbrain	15.5	16.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	1.124294	-10.358558	14	0.086206897
+Fn1	neural tube	11.5	12.5	False	Fn1-201	Fn1-201	include	include	-0.478261	-2.7223075	46	13.076228
+Fn1	neural tube	11.5	13.5	False	Fn1-201	Fn1-201	include	include	-13.605245	-13.480722	27	7.7505407
+Fn1	neural tube	11.5	14.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-26.599473	-33.922559	11	2.4318107
+Fn1	neural tube	11.5	15.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-23.078974	-27.893518	18	2.0703417
+Fn1	neural tube	12.5	13.5	False	Fn1-201	Fn1-201	include	include	-13.126984	-10.758415	27	7.7505407
+Fn1	neural tube	12.5	14.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-26.121212	-31.200252	11	2.4318107
+Fn1	neural tube	12.5	15.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-22.600713	-25.171211	18	2.0703417
+Fn1	neural tube	13.5	14.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-12.994228	-20.441837	11	2.4318107
+Fn1	neural tube	13.5	15.5	False	Fn1-201	Fn1-201,Fn1-202	include	include,unassigned	-9.473729	-14.412796	18	2.0703417
+Fn1	neural tube	14.5	15.5	False	Fn1-201,Fn1-202	Fn1-201,Fn1-202	include,unassigned	include,unassigned	3.520499	6.0290405	11	2.0703417
+Fn1	stomach	15.5	16.5	False	Fn1-201,Fn1-202	Fn1-201	include,unassigned	include	-3.698673	-3.41667	103	6.8096626
+Sptan1	embryonic facial prominence	10.5	11.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	2.638504	1.281709	34	3.2066026
+Sptan1	embryonic facial prominence	10.5	12.5	False	Sptan1-207	Sptan1-201	unassigned	skip	2.4417735	1.0742805	41	3.2066026
+Sptan1	embryonic facial prominence	10.5	13.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-20.814807	-20.409236	20	1.3996595
+Sptan1	embryonic facial prominence	10.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-5.541519	-3.767465	31	2.8109255
+Sptan1	embryonic facial prominence	11.5	12.5	False	Sptan1-207	Sptan1-201	unassigned	skip	-0.1967305	-0.2074285	34	3.4551084
+Sptan1	embryonic facial prominence	11.5	13.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-23.453311	-21.690945	20	1.3996595
+Sptan1	embryonic facial prominence	11.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-8.180023	-5.049174	31	2.8109255
+Sptan1	embryonic facial prominence	12.5	13.5	False	Sptan1-201	Sptan1-207,Sptan1-214	skip	unassigned	-23.256581	-21.483516	20	1.3996595
+Sptan1	embryonic facial prominence	12.5	15.5	False	Sptan1-201	Sptan1-207	skip	unassigned	-7.9832925	-4.8417455	31	2.8109255
+Sptan1	embryonic facial prominence	13.5	15.5	False	Sptan1-207,Sptan1-214	Sptan1-207	unassigned	unassigned	15.273288	16.641771	20	1.3996595
+Sptan1	forebrain	10.5	11.5	False	Sptan1-207	Sptan1-201,Sptan1-207	unassigned	skip,unassigned	27.968881	26.511963	55	0.42464942
+Sptan1	forebrain	10.5	12.5	False	Sptan1-207	Sptan1-203	unassigned	include	41.353118	40.486353	56	1.015793
+Sptan1	forebrain	10.5	13.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	50.640791	49.665662	56	1.7318159
+Sptan1	forebrain	10.5	14.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	59.666281	59.405049	56	2.189781
+Sptan1	forebrain	10.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	60.400554	60.377974	56	2.189781
+Sptan1	forebrain	10.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	60.970806	60.892271	56	2.189781
+Sptan1	forebrain	11.5	12.5	False	Sptan1-201,Sptan1-207	Sptan1-203	skip,unassigned	include	13.384237	13.97439	55	0.42464942
+Sptan1	forebrain	11.5	13.5	False	Sptan1-201,Sptan1-207	Sptan1-207	skip,unassigned	unassigned	22.67191	23.153699	55	0.42464942
+Sptan1	forebrain	11.5	14.5	False	Sptan1-201,Sptan1-207	Sptan1-207	skip,unassigned	unassigned	31.697401	32.893086	55	0.42464942
+Sptan1	forebrain	11.5	15.5	False	Sptan1-201,Sptan1-207	Sptan1-207	skip,unassigned	unassigned	32.431674	33.866011	55	0.42464942
+Sptan1	forebrain	11.5	16.5	False	Sptan1-201,Sptan1-207	Sptan1-207	skip,unassigned	unassigned	33.001925	34.380308	55	0.42464942
+Sptan1	forebrain	12.5	13.5	False	Sptan1-203	Sptan1-207	include	unassigned	9.2876735	9.1793095	79	1.015793
+Sptan1	forebrain	12.5	14.5	False	Sptan1-203	Sptan1-207	include	unassigned	18.313164	18.918696	96	1.015793
+Sptan1	forebrain	12.5	15.5	False	Sptan1-203	Sptan1-207	include	unassigned	19.047437	19.891622	96	1.015793
+Sptan1	forebrain	12.5	16.5	False	Sptan1-203	Sptan1-207	include	unassigned	19.617688	20.405919	96	1.015793
+Sptan1	forebrain	13.5	14.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	9.02549	9.739387	79	1.7318159
+Sptan1	forebrain	13.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	9.759763	10.712312	79	1.7318159
+Sptan1	forebrain	13.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	10.330015	11.226609	79	1.7318159
+Sptan1	forebrain	14.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	0.734273	0.9729255	129	3.877367
+Sptan1	forebrain	14.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	1.304525	1.4872225	101	3.6292175
+Sptan1	forebrain	15.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	0.570252	0.514297	101	3.6292175
+Sptan1	heart	10.5	11.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	7.1093425	6.54122	54	4.8542505
+Sptan1	heart	10.5	12.5	False	Sptan1-207	Sptan1-202,Sptan1-207	unassigned	skip,unassigned	9.6104	9.0867015	67	0.063543936
+Sptan1	heart	10.5	13.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-0.345512	-1.2504825	46	4.5549582
+Sptan1	heart	10.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-4.7321575	-0.4913645	63	4.8542505
+Sptan1	heart	10.5	16.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-0.768782	1.037461	58	1.2427623
+Sptan1	heart	11.5	12.5	False	Sptan1-207	Sptan1-202,Sptan1-207	unassigned	skip,unassigned	2.5010575	2.5454815	54	0.063543936
+Sptan1	heart	11.5	13.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-7.4548545	-7.7917025	46	4.5549582
+Sptan1	heart	11.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-11.8415	-7.0325845	54	5.124628
+Sptan1	heart	11.5	16.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-7.8781245	-5.503759	54	1.2427623
+Sptan1	heart	12.5	13.5	False	Sptan1-202,Sptan1-207	Sptan1-207	skip,unassigned	unassigned	-9.955912	-10.337184	46	0.063543936
+Sptan1	heart	12.5	15.5	False	Sptan1-202,Sptan1-207	Sptan1-207	skip,unassigned	unassigned	-14.342558	-9.578066	63	0.063543936
+Sptan1	heart	12.5	16.5	False	Sptan1-202,Sptan1-207	Sptan1-207,Sptan1-214	skip,unassigned	unassigned	-10.379182	-8.0492405	58	0.063543936
+Sptan1	heart	13.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-4.3866455	0.759118	46	4.5549582
+Sptan1	heart	13.5	16.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-0.42327	2.2879435	46	1.2427623
+Sptan1	heart	15.5	16.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	3.9633755	1.5288255	58	1.2427623
+Sptan1	hindbrain	10.5	11.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	30.058397	29.323775	54	4.3366113
+Sptan1	hindbrain	10.5	12.5	False	Sptan1-207	Sptan1-203	unassigned	include	31.715024	28.785883	54	5.3650757
+Sptan1	hindbrain	10.5	13.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	42.653591	44.998379	54	1.2827877
+Sptan1	hindbrain	10.5	14.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	43.543954	43.252666	54	3.5657347
+Sptan1	hindbrain	10.5	15.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	47.847617	45.686366	54	0.12149192
+Sptan1	hindbrain	10.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	46.331247	46.920102	54	5.3650757
+Sptan1	hindbrain	11.5	12.5	False	Sptan1-207	Sptan1-203	unassigned	include	1.6566275	-0.537892	66	4.3366113
+Sptan1	hindbrain	11.5	13.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	12.595195	15.674603	66	1.2827877
+Sptan1	hindbrain	11.5	14.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	13.485558	13.928891	66	3.5657347
+Sptan1	hindbrain	11.5	15.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	17.78922	16.362591	66	0.12149192
+Sptan1	hindbrain	11.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	16.27285	17.596327	66	4.3366113
+Sptan1	hindbrain	12.5	13.5	False	Sptan1-203	Sptan1-203,Sptan1-207	include	include,unassigned	10.938567	16.212495	94	1.2827877
+Sptan1	hindbrain	12.5	14.5	False	Sptan1-203	Sptan1-207	include	unassigned	11.82893	14.466783	94	3.5657347
+Sptan1	hindbrain	12.5	15.5	False	Sptan1-203	Sptan1-203,Sptan1-207	include	include,unassigned	16.132593	16.900483	94	0.12149192
+Sptan1	hindbrain	12.5	16.5	False	Sptan1-203	Sptan1-207	include	unassigned	14.616223	18.134219	94	9.1659078
+Sptan1	hindbrain	13.5	14.5	False	Sptan1-203,Sptan1-207	Sptan1-207	include,unassigned	unassigned	0.8903635	-1.7457125	98	1.2827877
+Sptan1	hindbrain	13.5	15.5	False	Sptan1-203,Sptan1-207	Sptan1-203,Sptan1-207	include,unassigned	include,unassigned	5.194026	0.6879875	98	0.12149192
+Sptan1	hindbrain	13.5	16.5	False	Sptan1-203,Sptan1-207	Sptan1-207	include,unassigned	unassigned	3.6776555	1.9217235	98	1.2827877
+Sptan1	hindbrain	14.5	15.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	4.3036625	2.4337	107	0.12149192
+Sptan1	hindbrain	14.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	2.787292	3.667436	122	3.5657347
+Sptan1	hindbrain	15.5	16.5	False	Sptan1-203,Sptan1-207	Sptan1-207	include,unassigned	unassigned	-1.5163705	1.233736	107	0.12149192
+Sptan1	intestine	15.5	16.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-9.1138465	-7.8257415	33	0.42600482
+Sptan1	kidney	15.5	16.5	False	Sptan1-201,Sptan1-207	Sptan1-207	skip,unassigned	unassigned	-0.9938995	0.2315175	50	4.0122324
+Sptan1	limb	10.5	11.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	1.1619698	0.95987765	46	1.1993769
+Sptan1	limb	10.5	12.5	False	Sptan1-207	Sptan1-201	unassigned	skip	6.0536584	8.0474521	39	1.1993769
+Sptan1	limb	10.5	13.5	False	Sptan1-207	Sptan1-201	unassigned	skip	-1.1648686	1.0702891	35	1.1993769
+Sptan1	limb	10.5	14.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	12.39112	12.037513	46	1.1993769
+Sptan1	limb	10.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	23.174104	24.088746	40	1.1993769
+Sptan1	limb	11.5	12.5	False	Sptan1-207	Sptan1-201	unassigned	skip	4.8916886	7.0875744	39	3.5104626
+Sptan1	limb	11.5	13.5	False	Sptan1-207	Sptan1-201	unassigned	skip	-2.3268384	0.11041145	35	2.0767967
+Sptan1	limb	11.5	14.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	11.22915	11.077635	58	3.5104626
+Sptan1	limb	11.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	22.012134	23.128868	40	3.5104626
+Sptan1	limb	12.5	13.5	False	Sptan1-201	Sptan1-201	skip	skip	-7.218527	-6.977163	35	2.0767967
+Sptan1	limb	12.5	14.5	False	Sptan1-201	Sptan1-207	skip	unassigned	6.3374615	3.990061	39	5.8876404
+Sptan1	limb	12.5	15.5	False	Sptan1-201	Sptan1-207	skip	unassigned	17.120445	16.041293	39	7.7553857
+Sptan1	limb	13.5	14.5	False	Sptan1-201	Sptan1-207	skip	unassigned	13.555989	10.967224	35	2.0767967
+Sptan1	limb	13.5	15.5	False	Sptan1-201	Sptan1-207	skip	unassigned	24.338973	23.018456	35	2.0767967
+Sptan1	limb	14.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	10.782984	12.051232	40	5.8876404
+Sptan1	liver	11.5	12.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-2.7790491	-1.0696474	15	2.991725
+Sptan1	liver	11.5	13.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-6.521739	3.5209961	5	4.0816327
+Sptan1	liver	11.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	3.478261	5.1876627	9	3.6885246
+Sptan1	liver	11.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	3.9483465	8.6797262	13	1.6736402
+Sptan1	liver	12.5	13.5	False	Sptan1-207	Sptan1-207,Sptan1-214	unassigned	unassigned	-3.7426899	4.5906435	5	2.991725
+Sptan1	liver	12.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	6.2573101	6.2573101	9	2.991725
+Sptan1	liver	12.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	6.7273956	9.7493736	13	1.6736402
+Sptan1	liver	13.5	15.5	False	Sptan1-207,Sptan1-214	Sptan1-207	unassigned	unassigned	10	1.6666665	5	3.6885246
+Sptan1	liver	13.5	16.5	False	Sptan1-207,Sptan1-214	Sptan1-207	unassigned	unassigned	10.470085	5.15873	5	1.6736402
+Sptan1	liver	15.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	0.4700855	3.4920635	9	1.6736402
+Sptan1	lung	15.5	16.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	0.698539	-0.1915325	32	0.19152196
+Sptan1	midbrain	10.5	11.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	7.4770795	7.3461875	69	4.4739377
+Sptan1	midbrain	10.5	12.5	False	Sptan1-207	Sptan1-203	unassigned	include	25.605021	26.73346	84	3.9270039
+Sptan1	midbrain	10.5	13.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	38.630408	38.197021	84	2.6139994
+Sptan1	midbrain	10.5	14.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	47.18222	45.976134	80	4.4739377
+Sptan1	midbrain	10.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	45.654038	44.420068	84	0.24922794
+Sptan1	midbrain	10.5	16.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	45.049892	45.577005	84	1.8496513
+Sptan1	midbrain	11.5	12.5	False	Sptan1-207	Sptan1-203	unassigned	include	18.127941	19.387273	69	3.9270039
+Sptan1	midbrain	11.5	13.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	31.153328	30.850833	69	2.6139994
+Sptan1	midbrain	11.5	14.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	39.705141	38.629947	69	4.7692013
+Sptan1	midbrain	11.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	38.176958	37.073881	69	0.24922794
+Sptan1	midbrain	11.5	16.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	37.572813	38.230817	69	1.8496513
+Sptan1	midbrain	12.5	13.5	False	Sptan1-203	Sptan1-203,Sptan1-207	include	include,unassigned	13.025387	11.46356	85	2.6139994
+Sptan1	midbrain	12.5	14.5	False	Sptan1-203	Sptan1-203,Sptan1-207	include	include,unassigned	21.5772	19.242674	80	3.9270039
+Sptan1	midbrain	12.5	15.5	False	Sptan1-203	Sptan1-207	include	unassigned	20.049017	17.686608	87	0.24922794
+Sptan1	midbrain	12.5	16.5	False	Sptan1-203	Sptan1-203,Sptan1-207	include	include,unassigned	19.444872	18.843544	87	1.8496513
+Sptan1	midbrain	13.5	14.5	False	Sptan1-203,Sptan1-207	Sptan1-203,Sptan1-207	include,unassigned	include,unassigned	8.5518125	7.779113	80	2.6139994
+Sptan1	midbrain	13.5	15.5	False	Sptan1-203,Sptan1-207	Sptan1-207	include,unassigned	unassigned	7.0236295	6.223047	85	0.24922794
+Sptan1	midbrain	13.5	16.5	False	Sptan1-203,Sptan1-207	Sptan1-203,Sptan1-207	include,unassigned	include,unassigned	6.4194845	7.3799835	85	1.8496513
+Sptan1	midbrain	14.5	15.5	False	Sptan1-203,Sptan1-207	Sptan1-207	include,unassigned	unassigned	-1.528183	-1.556066	80	0.24922794
+Sptan1	midbrain	14.5	16.5	False	Sptan1-203,Sptan1-207	Sptan1-203,Sptan1-207	include,unassigned	include,unassigned	-2.132328	-0.3991295	80	1.8496513
+Sptan1	midbrain	15.5	16.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	-0.604145	1.1569365	112	0.24922794
+Sptan1	neural tube	11.5	12.5	False	Sptan1-207	Sptan1-203	unassigned	include	13.853821	16.632694	77	4.3992606
+Sptan1	neural tube	11.5	13.5	False	Sptan1-207	Sptan1-203,Sptan1-207	unassigned	include,unassigned	24.521862	25.513927	61	1.5177315
+Sptan1	neural tube	11.5	14.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	33.600958	32.393558	77	2.3687991
+Sptan1	neural tube	11.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	31.338338	30.514581	77	3.2726836
+Sptan1	neural tube	12.5	13.5	False	Sptan1-203	Sptan1-203,Sptan1-207	include	include,unassigned	10.668042	8.8812335	61	1.5177315
+Sptan1	neural tube	12.5	14.5	False	Sptan1-203	Sptan1-207	include	unassigned	19.747137	15.760864	104	2.3687991
+Sptan1	neural tube	12.5	15.5	False	Sptan1-203	Sptan1-207	include	unassigned	17.484517	13.881887	81	3.2726836
+Sptan1	neural tube	13.5	14.5	False	Sptan1-203,Sptan1-207	Sptan1-207	include,unassigned	unassigned	9.079095	6.8796305	61	1.5177315
+Sptan1	neural tube	13.5	15.5	False	Sptan1-203,Sptan1-207	Sptan1-207	include,unassigned	unassigned	6.8164755	5.000653	61	1.5177315
+Sptan1	neural tube	14.5	15.5	False	Sptan1-207	Sptan1-207	unassigned	unassigned	-2.2626195	-1.8789775	81	2.3687991
+Sptan1	stomach	15.5	16.5	False	Sptan1-207	Sptan1-214	unassigned	unassigned	2.4310365	1.56499	39	1.0282382

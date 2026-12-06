@@ -1,0 +1,73 @@
+exon	boundary	scale	contrast	replicate_index	indexed_contrast	leave_index_out	mean_contrast
+EDA	left	percentage_points	Epop loss with Jarid2 and Aebp2 present	1	1.9354839	-2.917752	-1.3000067
+EDA	left	percentage_points	Epop loss with Jarid2 and Aebp2 present	2	-3.0665381	-0.41674098	-1.3000067
+EDA	left	percentage_points	Epop loss with Jarid2 and Aebp2 present	3	-2.7689658	-0.56552711	-1.3000067
+EDA	left	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	1	-4.0124356	-0.41958042	-1.6171988
+EDA	left	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	2	-3.6963037	-0.57764639	-1.6171988
+EDA	left	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	3	2.8571429	-3.8543697	-1.6171988
+EDA	left	percentage_points	difference of Epop effects	1	-5.9479195	2.4981715	-0.31719214
+EDA	left	percentage_points	difference of Epop effects	2	-0.62976561	-0.16090541	-0.31719214
+EDA	left	percentage_points	difference of Epop effects	3	5.6261087	-3.2888426	-0.31719214
+EDA	left	log_odds	Epop loss with Jarid2 and Aebp2 present	1	1.4240954	-0.7788791	-0.044554263
+EDA	left	log_odds	Epop loss with Jarid2 and Aebp2 present	2	-0.9788334	0.4225853	-0.044554263
+EDA	left	log_odds	Epop loss with Jarid2 and Aebp2 present	3	-0.5789248	0.222631	-0.044554263
+EDA	left	log_odds	Epop loss with Jarid2 and Aebp2 deleted	1	-0.89746087	0.1143787	-0.22290115
+EDA	left	log_odds	Epop loss with Jarid2 and Aebp2 deleted	2	-0.85514873	0.093222637	-0.22290115
+EDA	left	log_odds	Epop loss with Jarid2 and Aebp2 deleted	3	1.0839061	-0.8763048	-0.22290115
+EDA	left	log_odds	difference of Epop effects	1	-2.3215563	0.8932578	-0.17834689
+EDA	left	log_odds	difference of Epop effects	2	0.12368466	-0.32936267	-0.17834689
+EDA	left	log_odds	difference of Epop effects	3	1.6628309	-1.0989358	-0.17834689
+EDA	right	percentage_points	Epop loss with Jarid2 and Aebp2 present	1	2.5210084	-3.1795513	-1.2793647
+EDA	right	percentage_points	Epop loss with Jarid2 and Aebp2 present	2	-3.7250661	-0.056514036	-1.2793647
+EDA	right	percentage_points	Epop loss with Jarid2 and Aebp2 present	3	-2.6340365	-0.60202884	-1.2793647
+EDA	right	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	1	-4.8830728	-0.096153846	-1.6917935
+EDA	right	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	2	-3.525641	-0.77486974	-1.6917935
+EDA	right	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	3	3.3333333	-4.2043569	-1.6917935
+EDA	right	percentage_points	difference of Epop effects	1	-7.4040812	3.0833974	-0.41242878
+EDA	right	percentage_points	difference of Epop effects	2	0.19942506	-0.71835571	-0.41242878
+EDA	right	percentage_points	difference of Epop effects	3	5.9673698	-3.6023281	-0.41242878
+EDA	right	log_odds	Epop loss with Jarid2 and Aebp2 present	1	1.8561639	-0.78843351	0.093098947
+EDA	right	log_odds	Epop loss with Jarid2 and Aebp2 present	2	-1.0694131	0.67435499	0.093098947
+EDA	right	log_odds	Epop loss with Jarid2 and Aebp2 present	3	-0.50745389	0.39337536	0.093098947
+EDA	right	log_odds	Epop loss with Jarid2 and Aebp2 deleted	1	-0.97976031	-0.011467178	-0.33423155
+EDA	right	log_odds	Epop loss with Jarid2 and Aebp2 deleted	2	-0.72034593	-0.14117436	-0.33423155
+EDA	right	log_odds	Epop loss with Jarid2 and Aebp2 deleted	3	0.69741158	-0.85005312	-0.33423155
+EDA	right	log_odds	difference of Epop effects	1	-2.8359242	0.77696633	-0.4273305
+EDA	right	log_odds	difference of Epop effects	2	0.3490672	-0.81552935	-0.4273305
+EDA	right	log_odds	difference of Epop effects	3	1.2048655	-1.2434285	-0.4273305
+EDB	left	percentage_points	Epop loss with Jarid2 and Aebp2 present	1	1.5765766	3.7465278	3.0232107
+EDB	left	percentage_points	Epop loss with Jarid2 and Aebp2 present	2	4.4956907	2.2869708	3.0232107
+EDB	left	percentage_points	Epop loss with Jarid2 and Aebp2 present	3	2.997365	3.0361336	3.0232107
+EDB	left	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	1	-29.487179	-15.286077	-20.019778
+EDB	left	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	2	-12.846402	-23.606466	-20.019778
+EDB	left	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	3	-17.725753	-21.166791	-20.019778
+EDB	left	percentage_points	difference of Epop effects	1	-31.063756	-19.032605	-23.042989
+EDB	left	percentage_points	difference of Epop effects	2	-17.342092	-25.893437	-23.042989
+EDB	left	percentage_points	difference of Epop effects	3	-20.723117	-24.202924	-23.042989
+EDB	left	log_odds	Epop loss with Jarid2 and Aebp2 present	1	0.1751257	0.48517871	0.3818277
+EDB	left	log_odds	Epop loss with Jarid2 and Aebp2 present	2	0.62803279	0.25872516	0.3818277
+EDB	left	log_odds	Epop loss with Jarid2 and Aebp2 present	3	0.34232462	0.40157924	0.3818277
+EDB	left	log_odds	Epop loss with Jarid2 and Aebp2 deleted	1	-1.3392883	-0.94888571	-1.0790199
+EDB	left	log_odds	Epop loss with Jarid2 and Aebp2 deleted	2	-0.81548603	-1.2107869	-1.0790199
+EDB	left	log_odds	Epop loss with Jarid2 and Aebp2 deleted	3	-1.0822854	-1.0773872	-1.0790199
+EDB	left	log_odds	difference of Epop effects	1	-1.514414	-1.4340644	-1.4608476
+EDB	left	log_odds	difference of Epop effects	2	-1.4435188	-1.469512	-1.4608476
+EDB	left	log_odds	difference of Epop effects	3	-1.42461	-1.4789664	-1.4608476
+EDB	right	percentage_points	Epop loss with Jarid2 and Aebp2 present	1	0.68376068	5.6902837	4.0214427
+EDB	right	percentage_points	Epop loss with Jarid2 and Aebp2 present	2	6.7460317	2.6591481	4.0214427
+EDB	right	percentage_points	Epop loss with Jarid2 and Aebp2 present	3	4.6345356	3.7148962	4.0214427
+EDB	right	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	1	-13.019481	-13.257701	-13.178294
+EDB	right	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	2	-15.10101	-12.216936	-13.178294
+EDB	right	percentage_points	Epop loss with Jarid2 and Aebp2 deleted	3	-11.414392	-14.060245	-13.178294
+EDB	right	percentage_points	difference of Epop effects	1	-13.703241	-18.947985	-17.199737
+EDB	right	percentage_points	difference of Epop effects	2	-21.847042	-14.876084	-17.199737
+EDB	right	percentage_points	difference of Epop effects	3	-16.048928	-17.775142	-17.199737
+EDB	right	log_odds	Epop loss with Jarid2 and Aebp2 present	1	0.056624968	0.59604404	0.41623768
+EDB	right	log_odds	Epop loss with Jarid2 and Aebp2 present	2	0.67294447	0.28788428	0.41623768
+EDB	right	log_odds	Epop loss with Jarid2 and Aebp2 present	3	0.5191436	0.36478472	0.41623768
+EDB	right	log_odds	Epop loss with Jarid2 and Aebp2 deleted	1	-0.57105829	-0.75997613	-0.69700352
+EDB	right	log_odds	Epop loss with Jarid2 and Aebp2 deleted	2	-0.90029039	-0.59536008	-0.69700352
+EDB	right	log_odds	Epop loss with Jarid2 and Aebp2 deleted	3	-0.61966187	-0.73567434	-0.69700352
+EDB	right	log_odds	difference of Epop effects	1	-0.62768326	-1.3560202	-1.1132412
+EDB	right	log_odds	difference of Epop effects	2	-1.5732349	-0.88324437	-1.1132412
+EDB	right	log_odds	difference of Epop effects	3	-1.1388055	-1.1004591	-1.1132412
