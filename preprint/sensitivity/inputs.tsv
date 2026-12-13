@@ -1,0 +1,3 @@
+input	original_path	sha256
+fn1_raw_junction_counts.tsv	output/manuscripts/Fn1/source_data/fn1_raw_junction_counts.tsv	642b51a9fea9637631563e484b8b2a8e29a8bd6b4aa3eb15d1cebc21ed8f17c6
+external_junctions.tsv	output/manuscripts/Fn1/source_data/external_junctions.tsv	e7d775e168dfcf08ebbfe4c2f3e25c86df8665ae7fc4a3382099722100f70af9
